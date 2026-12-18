@@ -1,0 +1,25 @@
+{
+ "actualizado": "2026-12-18",
+ "ligas": [
+  {
+   "codigo": "E0",
+   "nombre": "Premier League"
+  },
+  {
+   "codigo": "SP1",
+   "nombre": "La Liga"
+  },
+  {
+   "codigo": "I1",
+   "nombre": "Serie A"
+  },
+  {
+   "codigo": "D1",
+   "nombre": "Bundesliga"
+  },
+  {
+   "codigo": "F1",
+   "nombre": "Ligue 1"
+  }
+ ]
+}

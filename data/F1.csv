@@ -1,0 +1,2463 @@
+Monaco,Lyon,0,3
+Marseille,Reims,0,2
+Angers,Bordeaux,3,1
+Brest,Toulouse,1,1
+Dijon,St Etienne,1,2
+Montpellier,Rennes,0,1
+Nice,Amiens,2,1
+Paris SG,Nimes,3,0
+Strasbourg,Metz,1,1
+Lille,Nantes,2,1
+Lyon,Angers,6,0
+Nantes,Marseille,0,0
+Amiens,Lille,1,0
+Bordeaux,Montpellier,1,1
+Metz,Monaco,3,0
+Nimes,Nice,1,2
+Toulouse,Dijon,1,0
+Rennes,Paris SG,2,1
+Reims,Strasbourg,0,0
+St Etienne,Brest,1,1
+Amiens,Nantes,1,2
+Angers,Metz,3,0
+Brest,Reims,1,0
+Dijon,Bordeaux,0,2
+Monaco,Nimes,2,2
+Strasbourg,Rennes,0,2
+Paris SG,Toulouse,4,0
+Montpellier,Lyon,1,0
+Nice,Marseille,1,2
+Lille,St Etienne,3,0
+Metz,Paris SG,0,2
+Lyon,Bordeaux,1,1
+Angers,Dijon,2,0
+Nantes,Montpellier,1,0
+Nimes,Brest,3,0
+Toulouse,Amiens,2,0
+Marseille,St Etienne,1,0
+Strasbourg,Monaco,2,2
+Reims,Lille,2,0
+Rennes,Nice,1,2
+Lille,Angers,2,1
+Amiens,Lyon,2,2
+Paris SG,Strasbourg,1,0
+Bordeaux,Metz,2,0
+Brest,Rennes,0,0
+Dijon,Nimes,0,0
+Montpellier,Nice,2,1
+Nantes,Reims,1,0
+St Etienne,Toulouse,2,2
+Monaco,Marseille,3,4
+Strasbourg,Nantes,2,1
+Nimes,Toulouse,1,0
+Reims,Monaco,0,0
+Nice,Dijon,2,1
+Bordeaux,Brest,2,2
+Marseille,Montpellier,1,1
+Metz,Amiens,1,2
+Rennes,Lille,1,1
+Angers,St Etienne,4,1
+Lyon,Paris SG,0,1
+Dijon,Marseille,0,0
+Monaco,Nice,3,1
+Toulouse,Angers,0,2
+Amiens,Bordeaux,1,3
+Brest,Lyon,2,2
+Lille,Strasbourg,2,0
+Montpellier,Nimes,1,0
+Nantes,Rennes,1,0
+St Etienne,Metz,0,1
+Paris SG,Reims,0,2
+Monaco,Brest,4,1
+Nice,Lille,1,1
+Metz,Toulouse,2,2
+Reims,Dijon,1,2
+Bordeaux,Paris SG,0,1
+Angers,Amiens,1,1
+Lyon,Nantes,0,1
+Strasbourg,Montpellier,1,0
+Nimes,St Etienne,0,1
+Marseille,Rennes,1,1
+Amiens,Marseille,3,1
+Toulouse,Bordeaux,1,3
+Nantes,Nice,1,0
+Montpellier,Monaco,3,1
+Brest,Metz,2,0
+Paris SG,Angers,4,0
+Dijon,Strasbourg,1,0
+Lille,Nimes,2,2
+Rennes,Reims,0,1
+St Etienne,Lyon,1,0
+Nice,Paris SG,1,4
+Reims,Montpellier,1,0
+Toulouse,Lille,2,1
+Nimes,Amiens,1,1
+Metz,Nantes,1,0
+Angers,Brest,0,1
+Lyon,Dijon,0,0
+Bordeaux,St Etienne,0,1
+Monaco,Rennes,3,2
+Marseille,Strasbourg,2,0
+Nantes,Monaco,0,1
+Strasbourg,Nice,1,0
+Reims,Nimes,0,0
+Montpellier,Angers,0,0
+Lyon,Metz,2,0
+Brest,Dijon,2,0
+Lille,Bordeaux,3,0
+Rennes,Toulouse,3,2
+St Etienne,Amiens,2,2
+Paris SG,Marseille,4,0
+Dijon,Paris SG,2,1
+Metz,Montpellier,2,2
+Toulouse,Lyon,2,3
+Angers,Strasbourg,1,0
+Marseille,Lille,2,1
+Amiens,Brest,1,0
+Bordeaux,Nantes,2,0
+Nice,Reims,2,0
+St Etienne,Monaco,1,0
+Nice,Bordeaux,1,1
+Brest,Paris SG,1,2
+Lille,Metz,0,0
+Reims,Angers,0,0
+Strasbourg,Nimes,4,1
+Monaco,Dijon,1,0
+Rennes,Amiens,3,1
+Montpellier,Toulouse,3,0
+Nantes,St Etienne,2,3
+Marseille,Lyon,2,1
+Paris SG,Lille,2,0
+Dijon,Rennes,2,1
+Metz,Reims,1,1
+Brest,Nantes,1,1
+Amiens,Strasbourg,0,4
+Lyon,Nice,2,1
+Angers,Nimes,1,0
+Bordeaux,Monaco,2,1
+St Etienne,Montpellier,0,0
+Toulouse,Marseille,0,2
+Marseille,Brest,2,1
+Reims,Bordeaux,1,1
+Nimes,Metz,1,1
+Nice,Angers,3,1
+Lille,Dijon,1,0
+Strasbourg,Lyon,1,2
+Montpellier,Amiens,4,2
+Nantes,Toulouse,2,1
+Rennes,St Etienne,2,1
+Angers,Marseille,0,2
+Bordeaux,Nimes,6,0
+Brest,Strasbourg,5,0
+Lyon,Lille,0,1
+Paris SG,Nantes,2,0
+Toulouse,Monaco,1,2
+Metz,Rennes,0,1
+Dijon,Montpellier,2,2
+St Etienne,Nice,4,1
+Lille,Brest,1,0
+Nimes,Lyon,0,4
+Montpellier,Paris SG,1,3
+Monaco,Amiens,3,0
+Nice,Metz,4,1
+Rennes,Angers,2,1
+Strasbourg,Toulouse,4,2
+Reims,St Etienne,3,1
+Nantes,Dijon,1,0
+Marseille,Bordeaux,3,1
+Lille,Montpellier,2,1
+Nimes,Nantes,0,1
+Toulouse,Reims,0,1
+Brest,Nice,0,0
+Amiens,Dijon,1,1
+Metz,Marseille,1,1
+Angers,Monaco,0,0
+Bordeaux,Strasbourg,0,1
+Lyon,Rennes,0,1
+St Etienne,Paris SG,0,4
+Strasbourg,St Etienne,2,1
+Rennes,Bordeaux,1,0
+Reims,Lyon,1,1
+Paris SG,Amiens,4,1
+Nice,Toulouse,3,0
+Monaco,Lille,5,1
+Montpellier,Brest,4,0
+Marseille,Nimes,3,1
+Dijon,Metz,2,2
+Nantes,Angers,1,2
+Rennes,Marseille,0,1
+Nimes,Reims,2,0
+Toulouse,Brest,2,5
+Metz,Strasbourg,1,0
+Amiens,Montpellier,1,2
+Angers,Nice,1,1
+Bordeaux,Lyon,1,2
+St Etienne,Nantes,0,2
+Dijon,Lille,1,0
+Paris SG,Monaco,3,3
+Amiens,Reims,1,1
+Nimes,Rennes,0,1
+Monaco,Paris SG,1,4
+Nice,Rennes,1,1
+Marseille,Angers,0,0
+Brest,Amiens,2,1
+Monaco,Strasbourg,1,3
+Montpellier,Dijon,2,1
+Reims,Metz,0,1
+St Etienne,Nimes,2,1
+Lille,Paris SG,0,2
+Nantes,Bordeaux,0,1
+Lyon,Toulouse,3,0
+Rennes,Nantes,3,2
+Paris SG,Montpellier,5,0
+Amiens,Toulouse,0,0
+Angers,Reims,1,4
+Dijon,Brest,3,0
+Nimes,Monaco,3,1
+Strasbourg,Lille,1,2
+Nice,Lyon,2,1
+Metz,St Etienne,3,1
+Bordeaux,Marseille,0,0
+Lille,Rennes,1,0
+Monaco,Angers,1,0
+Nantes,Paris SG,1,2
+Reims,Nice,1,1
+Nimes,Dijon,2,0
+Toulouse,Strasbourg,0,1
+Lyon,Amiens,0,0
+Brest,Bordeaux,1,1
+Montpellier,Metz,1,1
+St Etienne,Marseille,0,2
+Angers,Lille,0,2
+Marseille,Toulouse,1,0
+Amiens,Monaco,1,2
+Dijon,Nantes,3,3
+Metz,Bordeaux,1,2
+Nice,Nimes,1,3
+Rennes,Brest,0,0
+Strasbourg,Reims,3,0
+Paris SG,Lyon,4,2
+Montpellier,St Etienne,1,0
+Monaco,Montpellier,1,0
+Amiens,Paris SG,4,4
+Bordeaux,Dijon,2,2
+Nantes,Metz,0,0
+Nimes,Angers,1,0
+Toulouse,Nice,0,2
+Lille,Marseille,1,2
+Reims,Rennes,1,0
+Lyon,Strasbourg,1,1
+Brest,St Etienne,3,2
+Nice,Brest,2,2
+Metz,Lyon,0,2
+Marseille,Nantes,1,3
+Angers,Montpellier,1,0
+Dijon,Monaco,1,1
+Lille,Toulouse,3,0
+Strasbourg,Amiens,0,0
+St Etienne,Reims,1,1
+Rennes,Nimes,2,1
+Paris SG,Bordeaux,4,3
+Nimes,Marseille,2,3
+Montpellier,Strasbourg,3,0
+Monaco,Reims,1,1
+Toulouse,Rennes,0,2
+Amiens,Metz,0,1
+Paris SG,Dijon,4,0
+Brest,Angers,0,1
+Nantes,Lille,0,1
+Bordeaux,Nice,1,1
+Lyon,St Etienne,2,0
+Marseille,Amiens,2,2
+Reims,Brest,1,0
+Nice,Monaco,2,1
+Metz,Nimes,2,1
+Angers,Nantes,2,0
+Dijon,Toulouse,2,1
+St Etienne,Bordeaux,1,1
+Rennes,Montpellier,5,0
+Lille,Lyon,1,0
+Bordeaux,Nantes,0,0
+Dijon,Angers,0,1
+Lille,Rennes,1,1
+Nice,Lens,2,1
+Nimes,Brest,4,0
+Monaco,Reims,2,2
+Lorient,Strasbourg,3,1
+Lyon,Dijon,4,1
+Rennes,Montpellier,2,1
+Strasbourg,Nice,0,2
+St Etienne,Lorient,2,0
+Reims,Lille,0,1
+Angers,Bordeaux,0,2
+Metz,Monaco,0,1
+Nantes,Nimes,2,1
+Brest,Marseille,2,3
+Lens,Paris SG,1,0
+Bordeaux,Lyon,0,0
+Montpellier,Nice,3,1
+St Etienne,Strasbourg,2,0
+Nimes,Rennes,2,4
+Monaco,Nantes,2,1
+Lorient,Lens,2,3
+Paris SG,Marseille,0,1
+Angers,Reims,1,0
+Lille,Metz,1,0
+Dijon,Brest,0,2
+Montpellier,Lyon,2,1
+Paris SG,Metz,1,0
+Marseille,St Etienne,0,2
+Lyon,Nimes,0,0
+Lens,Bordeaux,2,1
+Rennes,Monaco,2,1
+Marseille,Lille,1,1
+Nantes,St Etienne,2,2
+Montpellier,Angers,4,1
+Strasbourg,Dijon,1,0
+Brest,Lorient,3,2
+Nice,Paris SG,0,3
+Metz,Reims,2,1
+Lille,Nantes,2,0
+St Etienne,Rennes,0,3
+Marseille,Metz,1,1
+Lorient,Lyon,1,1
+Reims,Paris SG,0,2
+Monaco,Strasbourg,3,2
+Nimes,Lens,1,1
+Angers,Brest,3,2
+Bordeaux,Nice,0,0
+Dijon,Montpellier,2,2
+Paris SG,Angers,6,1
+Lens,St Etienne,2,0
+Nice,Nantes,2,1
+Metz,Lorient,3,1
+Lyon,Marseille,1,1
+Rennes,Reims,2,2
+Strasbourg,Lille,0,3
+Brest,Monaco,1,0
+Bordeaux,Dijon,3,0
+Montpellier,Nimes,0,1
+Dijon,Rennes,1,1
+Nimes,Paris SG,0,4
+Reims,Lorient,1,3
+Marseille,Bordeaux,3,1
+St Etienne,Nice,1,3
+Lille,Lens,4,0
+Nantes,Brest,3,1
+Angers,Metz,1,1
+Strasbourg,Lyon,2,3
+Monaco,Montpellier,1,1
+Rennes,Angers,1,2
+Lorient,Marseille,0,1
+Paris SG,Dijon,4,0
+Bordeaux,Nimes,2,0
+Brest,Strasbourg,0,3
+Metz,St Etienne,2,0
+Montpellier,Reims,0,4
+Nice,Lille,1,1
+Lyon,Monaco,4,1
+Rennes,Brest,2,1
+Nantes,Paris SG,0,3
+Reims,Strasbourg,2,1
+Lille,Lyon,1,1
+Monaco,Bordeaux,4,0
+Nimes,Metz,0,1
+Dijon,Lorient,0,0
+Angers,Nice,0,3
+St Etienne,Montpellier,0,1
+Strasbourg,Marseille,0,1
+Bordeaux,Montpellier,0,2
+Paris SG,Rennes,3,0
+Brest,Lille,3,2
+Lens,Reims,4,4
+Lorient,Nantes,0,2
+Metz,Dijon,1,1
+Nimes,Angers,1,5
+Nice,Monaco,1,2
+Lyon,St Etienne,2,1
+Rennes,Bordeaux,0,1
+Monaco,Paris SG,3,2
+Brest,St Etienne,4,1
+Lille,Lorient,4,0
+Reims,Nimes,0,1
+Angers,Lyon,0,1
+Dijon,Lens,0,1
+Nantes,Metz,1,1
+Montpellier,Strasbourg,4,3
+Lens,Nantes,1,1
+Strasbourg,Rennes,1,1
+Marseille,Nantes,3,1
+Paris SG,Bordeaux,2,2
+St Etienne,Lille,1,1
+Nice,Dijon,1,3
+Metz,Brest,0,2
+Monaco,Nimes,3,0
+Lens,Angers,1,3
+Lyon,Reims,3,0
+Lorient,Montpellier,0,1
+Nimes,Marseille,0,2
+Rennes,Lens,0,2
+Montpellier,Paris SG,1,3
+Reims,Nice,0,0
+Metz,Lyon,1,3
+Nantes,Strasbourg,0,4
+Dijon,St Etienne,0,0
+Bordeaux,Brest,1,0
+Lille,Monaco,2,1
+Angers,Lorient,2,0
+St Etienne,Angers,0,0
+Marseille,Monaco,2,1
+Lens,Montpellier,2,3
+Nice,Rennes,0,1
+Brest,Reims,2,1
+Nantes,Dijon,1,1
+Strasbourg,Metz,2,2
+Lille,Bordeaux,2,1
+Paris SG,Lyon,0,1
+Lorient,Nimes,3,0
+Rennes,Marseille,2,1
+Paris SG,Lorient,2,0
+Monaco,Lens,0,3
+Lyon,Brest,2,2
+Bordeaux,St Etienne,1,2
+Nimes,Nice,0,2
+Angers,Strasbourg,0,2
+Reims,Nantes,3,2
+Montpellier,Metz,0,2
+Dijon,Lille,0,2
+Metz,Lens,2,0
+Marseille,Reims,1,1
+Nice,Lyon,1,4
+Lille,Paris SG,0,0
+Lorient,Rennes,0,3
+Strasbourg,Bordeaux,0,2
+St Etienne,Nimes,2,2
+Brest,Montpellier,2,2
+Nantes,Angers,1,1
+Dijon,Monaco,0,1
+Angers,Marseille,2,1
+Paris SG,Strasbourg,4,0
+Montpellier,Lille,2,3
+Monaco,St Etienne,2,2
+Lyon,Nantes,3,0
+Rennes,Metz,1,0
+Nice,Lorient,2,2
+Lens,Brest,2,1
+Bordeaux,Reims,1,3
+Nimes,Dijon,1,3
+St Etienne,Paris SG,1,1
+Reims,Dijon,0,0
+Marseille,Montpellier,3,1
+Lyon,Lens,3,2
+Lille,Angers,1,2
+Nantes,Rennes,0,0
+Metz,Bordeaux,0,0
+Lorient,Monaco,2,5
+Brest,Nice,2,0
+Strasbourg,Nimes,5,0
+Nimes,Lille,0,1
+Rennes,Lyon,2,2
+Reims,St Etienne,3,1
+Paris SG,Brest,3,0
+Montpellier,Nantes,1,1
+Monaco,Angers,3,0
+Metz,Nice,1,1
+Lens,Strasbourg,0,1
+Dijon,Marseille,0,0
+Bordeaux,Lorient,2,1
+Montpellier,Monaco,2,3
+Marseille,Nimes,1,2
+Angers,Paris SG,0,1
+Lyon,Metz,0,1
+Lille,Reims,2,1
+Strasbourg,St Etienne,1,0
+Nice,Bordeaux,0,3
+Nantes,Lens,1,1
+Brest,Rennes,1,2
+Marseille,Lens,0,1
+Paris SG,Montpellier,4,0
+Lens,Nice,0,1
+Monaco,Marseille,3,1
+St Etienne,Lyon,0,5
+Rennes,Lille,0,1
+Reims,Brest,1,0
+Dijon,Strasbourg,1,1
+Bordeaux,Angers,2,1
+Metz,Nantes,2,0
+Lorient,Dijon,3,2
+Lyon,Bordeaux,2,1
+Montpellier,Lens,1,2
+Lorient,Paris SG,3,2
+Nice,St Etienne,0,1
+Angers,Nimes,3,1
+Brest,Metz,2,4
+Strasbourg,Reims,0,1
+Lille,Dijon,1,0
+Nantes,Monaco,1,2
+Monaco,Nice,2,1
+Lens,Marseille,2,2
+St Etienne,Nantes,1,1
+Paris SG,Nimes,3,0
+Dijon,Lyon,0,1
+Strasbourg,Brest,2,2
+Rennes,Lorient,1,1
+Reims,Angers,0,0
+Metz,Montpellier,1,1
+Bordeaux,Lille,0,3
+Lorient,Reims,1,0
+Lyon,Strasbourg,3,0
+Lens,Rennes,0,0
+Marseille,Paris SG,0,2
+Nantes,Lille,0,2
+St Etienne,Metz,1,0
+Nice,Angers,3,0
+Montpellier,Dijon,4,2
+Brest,Bordeaux,2,1
+Nimes,Monaco,3,4
+Paris SG,Nice,2,1
+Reims,Lens,1,1
+Lyon,Montpellier,1,2
+Lille,Brest,0,0
+Bordeaux,Marseille,0,0
+Rennes,St Etienne,0,2
+Monaco,Lorient,2,2
+Dijon,Nimes,0,2
+Angers,Nantes,1,3
+Metz,Strasbourg,1,2
+Marseille,Nice,3,2
+Brest,Lyon,2,3
+St Etienne,Reims,1,1
+Nantes,Marseille,1,1
+Paris SG,Monaco,0,2
+Montpellier,Rennes,2,1
+Lens,Dijon,2,1
+Nice,Metz,1,2
+Nimes,Bordeaux,2,0
+Strasbourg,Angers,0,0
+Lorient,Lille,1,4
+Nimes,Lorient,1,0
+Rennes,Nice,1,2
+Bordeaux,Metz,1,2
+Dijon,Paris SG,0,4
+Monaco,Brest,2,0
+Angers,Lens,2,2
+Lorient,St Etienne,2,1
+Nimes,Nantes,1,1
+Reims,Montpellier,0,0
+Lille,Strasbourg,1,1
+Marseille,Lyon,1,1
+Strasbourg,Monaco,1,0
+Montpellier,Lorient,1,1
+Lille,Marseille,2,0
+Bordeaux,Paris SG,0,1
+Nantes,Reims,1,2
+Nice,Nimes,2,1
+Metz,Angers,0,1
+Lyon,Rennes,1,0
+Brest,Dijon,3,1
+St Etienne,Lens,2,3
+Marseille,Rennes,1,0
+Reims,Lyon,1,1
+Angers,St Etienne,0,1
+Marseille,Brest,3,1
+Paris SG,Nantes,1,2
+Monaco,Lille,0,0
+Rennes,Strasbourg,1,0
+Dijon,Bordeaux,1,3
+Lens,Metz,2,2
+Nimes,Montpellier,1,1
+Lorient,Nice,1,1
+St Etienne,Monaco,0,4
+Metz,Rennes,1,3
+Nice,Marseille,3,0
+Lille,Nimes,1,2
+Lyon,Paris SG,2,4
+Montpellier,Bordeaux,3,1
+Nantes,Lorient,1,1
+Dijon,Reims,0,1
+Brest,Angers,0,0
+Strasbourg,Lens,1,2
+Monaco,Metz,4,0
+Paris SG,Lille,0,1
+Lens,Lyon,1,1
+Marseille,Dijon,2,0
+Nimes,St Etienne,0,2
+Reims,Rennes,2,2
+Nantes,Nice,1,2
+Lorient,Brest,1,0
+Bordeaux,Strasbourg,2,3
+Angers,Montpellier,1,1
+Metz,Lille,0,2
+Strasbourg,Paris SG,1,4
+Montpellier,Marseille,3,3
+Lyon,Angers,3,0
+Monaco,Dijon,3,0
+St Etienne,Bordeaux,4,1
+Nice,Reims,0,0
+Brest,Nimes,1,1
+Rennes,Nantes,1,0
+Lens,Lorient,4,1
+Lille,Montpellier,1,1
+Angers,Rennes,0,3
+Marseille,Lorient,3,2
+Paris SG,St Etienne,3,2
+Brest,Lens,1,1
+Dijon,Nice,2,0
+Nimes,Strasbourg,1,1
+Reims,Metz,0,0
+Bordeaux,Monaco,0,3
+Nantes,Lyon,1,2
+Reims,Marseille,1,3
+St Etienne,Brest,1,2
+Metz,Paris SG,1,3
+Angers,Monaco,0,1
+Lyon,Lille,2,3
+Strasbourg,Nantes,1,2
+Lorient,Bordeaux,4,1
+Rennes,Dijon,5,1
+Lens,Nimes,2,1
+Nice,Montpellier,3,1
+Marseille,Strasbourg,1,1
+Paris SG,Lens,2,1
+Lille,Nice,2,0
+Monaco,Lyon,2,3
+Montpellier,St Etienne,1,2
+Nimes,Reims,2,2
+Lorient,Angers,2,0
+Dijon,Metz,1,5
+Brest,Nantes,1,4
+Bordeaux,Rennes,1,0
+Lens,Lille,0,3
+Nantes,Bordeaux,3,0
+Lyon,Lorient,4,1
+Rennes,Paris SG,1,1
+Reims,Monaco,0,1
+Strasbourg,Montpellier,2,3
+Metz,Nimes,0,3
+Angers,Dijon,3,0
+St Etienne,Marseille,1,0
+Nice,Brest,3,2
+Monaco,Rennes,2,1
+Bordeaux,Lens,3,0
+Dijon,Nantes,0,4
+Lille,St Etienne,0,0
+Lorient,Metz,2,1
+Marseille,Angers,3,2
+Montpellier,Brest,0,0
+Nice,Strasbourg,0,2
+Nimes,Lyon,2,5
+Paris SG,Reims,4,0
+St Etienne,Dijon,0,1
+Rennes,Nimes,2,0
+Strasbourg,Lorient,1,1
+Reims,Bordeaux,1,2
+Nantes,Montpellier,1,2
+Lyon,Nice,2,3
+Lens,Monaco,0,0
+Brest,Paris SG,0,2
+Angers,Lille,1,2
+Metz,Marseille,1,1
+Monaco,Nantes,1,1
+Lyon,Brest,1,1
+Troyes,Paris SG,1,2
+Nice,Reims,0,0
+Montpellier,Marseille,2,3
+Metz,Lille,3,3
+Strasbourg,Angers,0,2
+Rennes,Lens,1,1
+Bordeaux,Clermont,0,2
+St Etienne,Lorient,1,1
+Lorient,Monaco,1,0
+Lille,Nice,0,4
+Paris SG,Strasbourg,4,2
+Brest,Rennes,1,1
+Lens,St Etienne,2,2
+Marseille,Bordeaux,2,2
+Reims,Montpellier,3,3
+Angers,Lyon,3,0
+Clermont,Troyes,2,0
+Nantes,Metz,2,0
+Brest,Paris SG,2,4
+Monaco,Lens,0,2
+St Etienne,Lille,1,1
+Lyon,Clermont,3,3
+Bordeaux,Angers,1,1
+Metz,Reims,1,1
+Montpellier,Lorient,3,1
+Strasbourg,Troyes,1,1
+Rennes,Nantes,1,0
+Nantes,Lyon,0,1
+Nice,Bordeaux,4,0
+Marseille,St Etienne,3,1
+Lille,Montpellier,2,1
+Reims,Paris SG,0,2
+Strasbourg,Brest,3,1
+Clermont,Metz,2,2
+Lens,Lorient,2,2
+Angers,Rennes,2,0
+Troyes,Monaco,1,2
+Lorient,Lille,2,1
+Paris SG,Clermont,4,0
+Monaco,Marseille,0,2
+Lyon,Strasbourg,3,1
+Nantes,Nice,0,2
+Rennes,Reims,0,2
+Metz,Troyes,0,2
+Brest,Angers,1,1
+Bordeaux,Lens,2,3
+Montpellier,St Etienne,2,0
+Strasbourg,Metz,3,0
+Lens,Lille,1,0
+St Etienne,Bordeaux,1,2
+Paris SG,Lyon,2,1
+Marseille,Rennes,2,0
+Troyes,Montpellier,1,1
+Reims,Lorient,0,0
+Nice,Monaco,2,2
+Angers,Nantes,1,4
+Clermont,Brest,1,1
+Metz,Paris SG,1,2
+Lille,Reims,2,1
+Monaco,St Etienne,3,1
+Montpellier,Bordeaux,3,3
+Nantes,Brest,3,1
+Rennes,Clermont,6,0
+Angers,Marseille,0,0
+Lens,Strasbourg,0,1
+Lorient,Nice,1,0
+Lyon,Troyes,3,1
+Lyon,Lorient,1,1
+Paris SG,Montpellier,2,0
+St Etienne,Nice,0,3
+Strasbourg,Lille,1,2
+Marseille,Lens,2,3
+Clermont,Monaco,1,3
+Troyes,Angers,1,1
+Bordeaux,Rennes,1,1
+Brest,Metz,1,2
+Reims,Nantes,3,1
+Lens,Reims,2,0
+Montpellier,Strasbourg,1,1
+Nice,Brest,2,1
+St Etienne,Lyon,1,1
+Lille,Marseille,2,0
+Nantes,Troyes,2,0
+Monaco,Bordeaux,3,0
+Lorient,Clermont,1,1
+Angers,Metz,3,2
+Rennes,Paris SG,2,0
+Paris SG,Angers,2,1
+Clermont,Lille,1,0
+Lyon,Monaco,2,0
+Marseille,Lorient,4,1
+Montpellier,Lens,1,0
+Strasbourg,St Etienne,5,1
+Troyes,Nice,1,0
+Brest,Reims,1,1
+Bordeaux,Nantes,1,1
+Metz,Rennes,0,3
+St Etienne,Angers,2,2
+Nantes,Clermont,2,1
+Lille,Brest,1,1
+Monaco,Montpellier,3,1
+Nice,Lyon,3,2
+Lens,Metz,4,1
+Lorient,Bordeaux,1,1
+Reims,Troyes,1,2
+Rennes,Strasbourg,1,0
+Marseille,Paris SG,0,0
+Nice,Marseille,1,1
+Paris SG,Lille,2,1
+Lyon,Lens,2,1
+Metz,St Etienne,1,1
+Angers,Nice,1,2
+Bordeaux,Reims,3,2
+Montpellier,Nantes,2,0
+Strasbourg,Lorient,4,0
+Troyes,Rennes,2,2
+Brest,Monaco,2,0
+Clermont,Marseille,0,1
+Lens,Troyes,4,0
+Lille,Angers,1,1
+Bordeaux,Paris SG,2,3
+Rennes,Lyon,4,1
+St Etienne,Clermont,3,2
+Reims,Monaco,0,0
+Nice,Montpellier,0,1
+Lorient,Brest,1,2
+Marseille,Metz,0,0
+Nantes,Strasbourg,2,2
+Monaco,Lille,2,2
+Paris SG,Nantes,3,1
+Rennes,Montpellier,2,0
+Clermont,Nice,1,2
+Troyes,St Etienne,0,1
+Strasbourg,Reims,1,1
+Metz,Bordeaux,3,3
+Brest,Lens,4,0
+Angers,Lorient,1,0
+Lens,Angers,2,2
+Lille,Nantes,1,1
+Nice,Metz,0,1
+Reims,Clermont,1,0
+Marseille,Troyes,1,0
+Monaco,Strasbourg,1,1
+Montpellier,Lyon,0,1
+Bordeaux,Brest,1,2
+St Etienne,Paris SG,1,3
+Lorient,Rennes,0,2
+Angers,Monaco,1,3
+Brest,St Etienne,1,0
+Metz,Montpellier,1,3
+Strasbourg,Bordeaux,5,2
+Troyes,Lorient,2,0
+Clermont,Lens,2,2
+Nantes,Marseille,0,1
+Paris SG,Nice,0,0
+Rennes,Lille,1,2
+Lyon,Reims,1,2
+Marseille,Brest,1,2
+Lille,Troyes,2,1
+Lens,Paris SG,1,1
+Reims,Angers,1,2
+Nice,Strasbourg,0,3
+Bordeaux,Lyon,2,2
+Monaco,Metz,4,0
+Lorient,Nantes,0,1
+St Etienne,Rennes,0,5
+Montpellier,Clermont,1,0
+Nantes,Lens,3,2
+Brest,Montpellier,0,4
+Reims,St Etienne,2,0
+Paris SG,Monaco,2,0
+Strasbourg,Marseille,0,2
+Troyes,Bordeaux,1,2
+Metz,Lorient,4,1
+Angers,Clermont,0,1
+Lille,Lyon,0,0
+Rennes,Nice,1,2
+Montpellier,Angers,4,1
+St Etienne,Nantes,0,1
+Nice,Lens,2,1
+Monaco,Rennes,2,1
+Troyes,Brest,1,1
+Lyon,Metz,1,1
+Lorient,Paris SG,1,1
+Bordeaux,Lille,2,3
+Marseille,Reims,1,1
+Bordeaux,Marseille,0,1
+Lens,Rennes,1,0
+Lyon,Paris SG,1,1
+Nantes,Monaco,0,0
+Metz,Strasbourg,0,2
+Clermont,Reims,0,0
+Brest,Nice,0,3
+Nice,Nantes,2,1
+St Etienne,Lens,1,2
+Paris SG,Brest,2,0
+Marseille,Lille,1,1
+Troyes,Lyon,0,1
+Reims,Metz,0,1
+Strasbourg,Montpellier,3,1
+Lorient,Angers,0,0
+Rennes,Bordeaux,6,0
+Monaco,Clermont,4,0
+Clermont,Strasbourg,0,2
+Lille,Lorient,3,1
+Montpellier,Troyes,0,1
+Lyon,St Etienne,1,0
+Lens,Marseille,0,2
+Brest,Lille,2,0
+Montpellier,Monaco,3,2
+Nantes,Lorient,4,2
+Clermont,Rennes,2,1
+Metz,Nice,0,2
+Angers,Troyes,2,1
+Paris SG,Reims,4,0
+Bordeaux,Strasbourg,4,3
+Angers,St Etienne,0,1
+Lyon,Marseille,2,1
+Marseille,Angers,5,2
+Monaco,Lyon,2,0
+St Etienne,Montpellier,3,1
+Lorient,Lens,2,0
+Nice,Clermont,0,1
+Reims,Bordeaux,5,0
+Strasbourg,Nantes,1,0
+Troyes,Metz,0,0
+Rennes,Brest,2,0
+Lille,Paris SG,1,5
+Paris SG,Rennes,1,0
+Lyon,Nice,2,0
+Montpellier,Lille,0,1
+Monaco,Lorient,0,0
+Angers,Strasbourg,0,1
+Brest,Troyes,5,1
+Clermont,St Etienne,1,2
+Nantes,Reims,1,0
+Lens,Bordeaux,3,2
+Metz,Marseille,1,2
+Lille,Metz,0,0
+Nantes,Paris SG,3,1
+Lens,Lyon,1,1
+Nice,Angers,1,0
+Lorient,Montpellier,0,1
+Reims,Brest,1,1
+Rennes,Troyes,4,1
+St Etienne,Strasbourg,2,2
+Bordeaux,Monaco,1,1
+Marseille,Clermont,0,2
+Montpellier,Rennes,2,4
+Paris SG,St Etienne,3,1
+Strasbourg,Nice,0,0
+Monaco,Reims,1,2
+Angers,Lens,1,2
+Brest,Lorient,0,1
+Clermont,Bordeaux,1,1
+Metz,Nantes,0,0
+Troyes,Marseille,1,1
+Lyon,Lille,0,1
+Lorient,Lyon,1,4
+Nice,Paris SG,1,0
+Lens,Brest,0,1
+Lille,Clermont,4,0
+Marseille,Monaco,0,1
+Rennes,Angers,2,0
+St Etienne,Metz,1,0
+Nantes,Montpellier,2,0
+Bordeaux,Troyes,0,2
+Reims,Strasbourg,1,1
+Lille,St Etienne,0,0
+Montpellier,Nice,0,0
+Troyes,Nantes,1,0
+Brest,Marseille,1,4
+Lyon,Rennes,2,4
+Strasbourg,Monaco,1,0
+Metz,Lens,0,0
+Clermont,Lorient,0,2
+Angers,Reims,0,1
+Paris SG,Bordeaux,3,0
+St Etienne,Troyes,1,1
+Lens,Clermont,3,1
+Nantes,Lille,0,1
+Marseille,Nice,2,1
+Reims,Lyon,0,0
+Rennes,Metz,6,1
+Lorient,Strasbourg,0,0
+Bordeaux,Montpellier,0,2
+Angers,Brest,1,0
+Monaco,Paris SG,3,0
+Nice,Rennes,1,1
+Lille,Bordeaux,0,0
+Paris SG,Lorient,5,1
+Lyon,Angers,3,2
+Troyes,Reims,1,0
+St Etienne,Marseille,2,4
+Metz,Monaco,1,2
+Clermont,Nantes,2,3
+Strasbourg,Lens,1,0
+Montpellier,Brest,1,2
+Lorient,St Etienne,6,2
+Reims,Rennes,2,3
+Clermont,Paris SG,1,6
+Strasbourg,Lyon,1,1
+Marseille,Montpellier,2,0
+Lens,Nice,3,0
+Bordeaux,Metz,3,1
+Brest,Nantes,1,1
+Angers,Lille,1,1
+Monaco,Troyes,2,1
+Rennes,Monaco,2,3
+St Etienne,Brest,2,1
+Lille,Lens,1,2
+Paris SG,Marseille,2,1
+Lyon,Bordeaux,6,1
+Troyes,Strasbourg,1,1
+Montpellier,Reims,0,0
+Metz,Clermont,1,1
+Nice,Lorient,2,1
+Nantes,Angers,1,1
+Strasbourg,Rennes,2,1
+Marseille,Nantes,3,2
+Lens,Montpellier,2,0
+Brest,Lyon,2,1
+Angers,Paris SG,0,3
+Reims,Lille,2,1
+Monaco,Nice,1,0
+Lorient,Metz,1,0
+Bordeaux,St Etienne,2,2
+Troyes,Clermont,0,1
+Lyon,Montpellier,5,2
+St Etienne,Monaco,1,4
+Paris SG,Lens,1,1
+Lille,Strasbourg,1,0
+Rennes,Lorient,5,0
+Clermont,Angers,2,2
+Metz,Brest,0,1
+Nantes,Bordeaux,5,3
+Nice,Troyes,1,0
+Reims,Marseille,0,1
+Strasbourg,Paris SG,3,3
+Lens,Nantes,2,2
+Rennes,St Etienne,2,0
+Troyes,Lille,3,0
+Brest,Clermont,2,0
+Lorient,Reims,1,2
+Monaco,Angers,2,0
+Montpellier,Metz,2,2
+Bordeaux,Nice,0,1
+Marseille,Lyon,0,3
+Lille,Monaco,1,2
+Brest,Strasbourg,0,1
+Lorient,Marseille,0,3
+Reims,Lens,1,2
+Paris SG,Troyes,2,2
+Angers,Bordeaux,4,1
+Metz,Lyon,3,2
+Clermont,Montpellier,2,1
+Nice,St Etienne,4,2
+Nantes,Rennes,2,1
+Troyes,Lens,1,3
+Strasbourg,Clermont,1,0
+St Etienne,Reims,1,2
+Rennes,Marseille,2,0
+Nice,Lille,1,3
+Montpellier,Paris SG,0,4
+Metz,Angers,1,0
+Lyon,Nantes,3,2
+Bordeaux,Lorient,0,0
+Monaco,Brest,4,2
+Marseille,Strasbourg,4,0
+Reims,Nice,2,3
+Paris SG,Metz,5,0
+Lorient,Troyes,1,1
+Nantes,St Etienne,1,1
+Lens,Monaco,2,2
+Clermont,Lyon,1,2
+Brest,Bordeaux,2,4
+Angers,Montpellier,2,0
+Lille,Rennes,2,2
+Lyon,Ajaccio,2,1
+Strasbourg,Monaco,1,2
+Clermont,Paris SG,0,5
+Marseille,Reims,4,1
+Rennes,Lorient,0,1
+Montpellier,Troyes,3,2
+Lens,Brest,3,2
+Angers,Nantes,0,0
+Toulouse,Nice,1,1
+Lille,Auxerre,4,1
+Nantes,Lille,1,1
+Monaco,Rennes,1,1
+Paris SG,Montpellier,5,2
+Brest,Marseille,1,1
+Nice,Strasbourg,1,1
+Troyes,Toulouse,0,3
+Auxerre,Angers,2,2
+Ajaccio,Lens,0,0
+Reims,Clermont,2,4
+Lyon,Troyes,4,1
+Monaco,Lens,1,4
+Marseille,Nantes,2,1
+Lille,Paris SG,1,7
+Rennes,Ajaccio,2,1
+Toulouse,Lorient,2,2
+Montpellier,Auxerre,1,2
+Angers,Brest,1,3
+Strasbourg,Reims,1,1
+Clermont,Nice,1,0
+Ajaccio,Lille,1,3
+Auxerre,Strasbourg,1,0
+Lens,Rennes,2,1
+Paris SG,Monaco,1,1
+Reims,Lyon,1,1
+Nice,Marseille,0,3
+Troyes,Angers,3,1
+Brest,Montpellier,0,7
+Nantes,Toulouse,3,1
+Lorient,Clermont,2,1
+Toulouse,Paris SG,0,3
+Rennes,Brest,3,1
+Marseille,Clermont,1,0
+Lens,Lorient,5,2
+Lille,Nice,1,2
+Montpellier,Ajaccio,2,0
+Monaco,Troyes,2,4
+Lyon,Auxerre,2,1
+Angers,Reims,2,4
+Strasbourg,Nantes,1,1
+Auxerre,Marseille,0,2
+Lyon,Angers,5,0
+Nantes,Paris SG,0,3
+Troyes,Rennes,1,1
+Nice,Monaco,0,1
+Reims,Lens,1,1
+Ajaccio,Lorient,0,1
+Brest,Strasbourg,1,1
+Montpellier,Lille,1,3
+Clermont,Toulouse,2,0
+Lorient,Lyon,3,1
+Lens,Troyes,1,0
+Paris SG,Brest,1,0
+Marseille,Lille,2,1
+Monaco,Lyon,2,1
+Strasbourg,Clermont,0,0
+Ajaccio,Nice,0,1
+Angers,Montpellier,2,1
+Lorient,Nantes,3,2
+Toulouse,Reims,1,0
+Rennes,Auxerre,5,0
+Auxerre,Lorient,1,3
+Lille,Toulouse,2,1
+Montpellier,Strasbourg,2,1
+Reims,Monaco,0,3
+Brest,Ajaccio,0,1
+Clermont,Troyes,1,3
+Marseille,Rennes,1,1
+Nice,Angers,0,1
+Nantes,Lens,0,0
+Lyon,Paris SG,0,1
+Angers,Marseille,0,3
+Strasbourg,Rennes,1,3
+Paris SG,Nice,2,1
+Troyes,Reims,2,2
+Toulouse,Montpellier,4,2
+Monaco,Nantes,4,1
+Ajaccio,Clermont,1,3
+Lorient,Lille,2,1
+Auxerre,Brest,1,1
+Lens,Lyon,1,0
+Lyon,Toulouse,1,1
+Marseille,Ajaccio,1,2
+Reims,Paris SG,0,0
+Montpellier,Monaco,0,2
+Angers,Strasbourg,2,3
+Brest,Lorient,1,2
+Clermont,Auxerre,2,1
+Nice,Troyes,3,2
+Rennes,Nantes,3,0
+Lille,Lens,1,0
+Strasbourg,Lille,0,3
+Lorient,Reims,0,0
+Lens,Montpellier,1,0
+Troyes,Ajaccio,1,1
+Rennes,Lyon,3,2
+Monaco,Clermont,1,1
+Auxerre,Nice,1,1
+Toulouse,Angers,3,2
+Nantes,Brest,4,1
+Paris SG,Marseille,1,0
+Ajaccio,Paris SG,0,3
+Montpellier,Lyon,1,2
+Marseille,Lens,0,1
+Angers,Rennes,1,2
+Clermont,Brest,1,3
+Reims,Auxerre,2,1
+Toulouse,Strasbourg,2,2
+Troyes,Lorient,2,2
+Nice,Nantes,1,1
+Lille,Monaco,4,3
+Lens,Toulouse,3,0
+Paris SG,Troyes,4,3
+Strasbourg,Marseille,2,2
+Lyon,Lille,1,0
+Rennes,Montpellier,3,0
+Nantes,Clermont,1,1
+Lorient,Nice,1,2
+Brest,Reims,0,0
+Auxerre,Ajaccio,1,0
+Monaco,Angers,2,0
+Troyes,Auxerre,1,1
+Ajaccio,Strasbourg,4,2
+Angers,Lens,1,2
+Marseille,Lyon,1,0
+Lille,Rennes,1,1
+Toulouse,Monaco,0,2
+Reims,Nantes,1,0
+Clermont,Montpellier,1,1
+Lorient,Paris SG,1,2
+Nice,Brest,1,0
+Lyon,Nice,1,1
+Lens,Clermont,2,1
+Rennes,Toulouse,2,1
+Nantes,Ajaccio,2,2
+Monaco,Marseille,2,3
+Montpellier,Reims,1,1
+Strasbourg,Lorient,1,1
+Brest,Troyes,2,1
+Paris SG,Auxerre,5,0
+Lille,Angers,1,0
+Ajaccio,Angers,1,0
+Troyes,Nantes,0,0
+Auxerre,Monaco,2,3
+Clermont,Lille,0,2
+Brest,Lyon,2,4
+Paris SG,Strasbourg,2,1
+Nice,Lens,0,0
+Marseille,Toulouse,6,1
+Reims,Rennes,3,1
+Lorient,Montpellier,0,2
+Angers,Lorient,1,2
+Monaco,Brest,1,0
+Nantes,Auxerre,1,0
+Toulouse,Ajaccio,2,0
+Lyon,Clermont,0,1
+Lens,Paris SG,3,1
+Rennes,Nice,2,1
+Montpellier,Marseille,1,2
+Strasbourg,Troyes,2,3
+Lille,Reims,1,1
+Paris SG,Angers,2,0
+Ajaccio,Reims,0,1
+Auxerre,Toulouse,0,5
+Brest,Lille,0,0
+Clermont,Rennes,2,1
+Nantes,Lyon,0,0
+Lorient,Monaco,2,2
+Nice,Montpellier,6,1
+Strasbourg,Lens,2,2
+Troyes,Marseille,0,2
+Lens,Auxerre,1,0
+Marseille,Lorient,3,1
+Lyon,Strasbourg,1,2
+Toulouse,Brest,1,1
+Monaco,Ajaccio,7,1
+Reims,Nice,0,0
+Rennes,Paris SG,1,0
+Angers,Clermont,1,2
+Lille,Troyes,5,1
+Montpellier,Nantes,0,3
+Lorient,Rennes,2,1
+Marseille,Monaco,1,1
+Troyes,Lens,1,1
+Nice,Lille,1,0
+Auxerre,Montpellier,0,2
+Brest,Angers,4,0
+Clermont,Nantes,0,0
+Strasbourg,Toulouse,1,2
+Ajaccio,Lyon,0,2
+Paris SG,Reims,1,1
+Rennes,Strasbourg,3,0
+Monaco,Auxerre,3,2
+Lyon,Brest,0,0
+Lens,Nice,0,1
+Montpellier,Paris SG,1,3
+Reims,Lorient,4,2
+Nantes,Marseille,0,2
+Lille,Clermont,0,0
+Angers,Ajaccio,1,2
+Toulouse,Troyes,4,1
+Paris SG,Toulouse,2,1
+Troyes,Lyon,1,3
+Rennes,Lille,1,3
+Marseille,Nice,1,3
+Brest,Lens,1,1
+Strasbourg,Montpellier,2,0
+Auxerre,Reims,0,0
+Ajaccio,Nantes,0,2
+Clermont,Monaco,0,2
+Lorient,Angers,0,0
+Nice,Ajaccio,3,0
+Monaco,Paris SG,3,1
+Clermont,Marseille,0,2
+Reims,Troyes,4,0
+Lyon,Lens,2,1
+Montpellier,Brest,3,0
+Nantes,Lorient,1,0
+Angers,Auxerre,1,1
+Toulouse,Rennes,3,1
+Lille,Strasbourg,2,0
+Auxerre,Lyon,2,1
+Nice,Reims,0,0
+Strasbourg,Angers,2,1
+Paris SG,Lille,4,3
+Brest,Monaco,1,2
+Lorient,Ajaccio,3,0
+Troyes,Montpellier,0,1
+Lens,Nantes,3,1
+Toulouse,Marseille,2,3
+Rennes,Clermont,2,0
+Lille,Brest,2,1
+Angers,Lyon,1,3
+Montpellier,Lens,1,1
+Reims,Toulouse,3,0
+Monaco,Nice,0,3
+Marseille,Paris SG,0,3
+Nantes,Rennes,0,1
+Ajaccio,Troyes,2,1
+Lorient,Auxerre,0,1
+Clermont,Strasbourg,1,1
+Nice,Auxerre,1,1
+Lens,Lille,1,1
+Paris SG,Nantes,4,2
+Rennes,Marseille,0,1
+Lyon,Lorient,0,0
+Toulouse,Clermont,0,1
+Strasbourg,Brest,0,1
+Montpellier,Angers,5,0
+Troyes,Monaco,2,2
+Reims,Ajaccio,1,0
+Lille,Lyon,3,3
+Auxerre,Rennes,0,0
+Brest,Paris SG,1,2
+Nantes,Nice,2,2
+Marseille,Strasbourg,2,2
+Lorient,Troyes,2,0
+Monaco,Reims,0,1
+Ajaccio,Montpellier,0,1
+Clermont,Lens,0,4
+Angers,Toulouse,0,2
+Lyon,Nantes,1,1
+Toulouse,Lille,0,2
+Lens,Angers,3,0
+Ajaccio,Monaco,0,2
+Montpellier,Clermont,2,1
+Nice,Lorient,1,1
+Strasbourg,Auxerre,2,0
+Troyes,Brest,2,2
+Paris SG,Rennes,0,2
+Reims,Marseille,1,2
+Marseille,Montpellier,1,1
+Auxerre,Troyes,1,0
+Rennes,Lens,0,1
+Paris SG,Lyon,0,1
+Monaco,Strasbourg,4,3
+Nantes,Reims,0,3
+Clermont,Ajaccio,2,1
+Angers,Nice,1,1
+Lille,Lorient,3,1
+Brest,Toulouse,3,1
+Lens,Strasbourg,2,1
+Angers,Lille,1,0
+Nice,Paris SG,0,2
+Lorient,Marseille,0,0
+Nantes,Monaco,2,2
+Troyes,Clermont,0,2
+Montpellier,Toulouse,1,2
+Ajaccio,Auxerre,0,3
+Lyon,Rennes,3,1
+Reims,Brest,1,1
+Toulouse,Lyon,1,2
+Rennes,Reims,3,0
+Paris SG,Lens,3,1
+Marseille,Troyes,3,1
+Monaco,Lorient,3,1
+Strasbourg,Ajaccio,3,1
+Clermont,Angers,2,1
+Auxerre,Nantes,2,1
+Lille,Montpellier,2,1
+Brest,Nice,1,0
+Angers,Paris SG,1,2
+Auxerre,Lille,1,1
+Lens,Monaco,3,0
+Lyon,Marseille,1,2
+Montpellier,Rennes,1,0
+Nice,Clermont,1,2
+Lorient,Toulouse,0,1
+Ajaccio,Brest,0,0
+Reims,Strasbourg,0,2
+Nantes,Troyes,2,2
+Strasbourg,Lyon,1,2
+Lille,Ajaccio,3,0
+Marseille,Auxerre,2,1
+Troyes,Nice,0,1
+Paris SG,Lorient,1,3
+Clermont,Reims,1,0
+Monaco,Montpellier,0,4
+Rennes,Angers,4,2
+Toulouse,Lens,0,1
+Brest,Nantes,2,0
+Nice,Rennes,2,1
+Reims,Lille,1,0
+Lens,Marseille,2,1
+Troyes,Paris SG,1,3
+Lyon,Montpellier,5,4
+Nantes,Strasbourg,0,2
+Auxerre,Clermont,1,1
+Ajaccio,Toulouse,0,0
+Angers,Monaco,1,2
+Lorient,Brest,2,1
+Lens,Reims,2,1
+Strasbourg,Nice,2,0
+Paris SG,Ajaccio,5,0
+Monaco,Lille,0,0
+Marseille,Angers,3,1
+Toulouse,Nantes,0,0
+Rennes,Troyes,4,0
+Montpellier,Lorient,1,1
+Brest,Auxerre,1,0
+Clermont,Lyon,2,1
+Lyon,Monaco,3,1
+Nantes,Montpellier,0,3
+Lille,Marseille,2,1
+Auxerre,Paris SG,1,2
+Lorient,Lens,1,3
+Troyes,Strasbourg,1,1
+Nice,Toulouse,0,0
+Brest,Clermont,2,1
+Ajaccio,Rennes,0,5
+Reims,Angers,2,2
+Rennes,Monaco,2,0
+Toulouse,Auxerre,1,1
+Strasbourg,Paris SG,1,1
+Marseille,Brest,1,2
+Montpellier,Nice,2,3
+Lille,Nantes,2,1
+Lens,Ajaccio,3,0
+Clermont,Lorient,2,0
+Angers,Troyes,2,1
+Lyon,Reims,3,0
+Troyes,Lille,1,1
+Reims,Montpellier,1,3
+Paris SG,Clermont,2,3
+Nice,Lyon,3,1
+Nantes,Angers,1,0
+Lorient,Strasbourg,2,1
+Brest,Rennes,1,2
+Auxerre,Lens,1,3
+Ajaccio,Marseille,1,0
+Monaco,Toulouse,1,2
+Nice,Lille,1,1
+Marseille,Reims,2,1
+Paris SG,Lorient,0,0
+Rennes,Metz,5,1
+Strasbourg,Lyon,2,1
+Nantes,Toulouse,1,2
+Brest,Lens,3,2
+Clermont,Monaco,2,4
+Montpellier,Le Havre,2,2
+Metz,Marseille,2,2
+Lyon,Montpellier,1,4
+Toulouse,Paris SG,1,1
+Lille,Nantes,2,0
+Le Havre,Brest,1,2
+Lorient,Nice,1,1
+Monaco,Strasbourg,3,0
+Lens,Rennes,1,1
+Reims,Clermont,2,0
+Nantes,Monaco,3,3
+Marseille,Brest,2,0
+Paris SG,Lens,3,1
+Strasbourg,Toulouse,2,0
+Lorient,Lille,4,1
+Nice,Lyon,0,0
+Montpellier,Reims,1,3
+Rennes,Le Havre,2,2
+Clermont,Metz,0,1
+Nantes,Marseille,1,1
+Brest,Rennes,0,0
+Monaco,Lens,3,0
+Toulouse,Clermont,2,2
+Le Havre,Lorient,3,0
+Lille,Montpellier,1,0
+Metz,Reims,2,2
+Nice,Strasbourg,2,0
+Lyon,Paris SG,1,4
+Paris SG,Nice,2,3
+Rennes,Lille,2,2
+Lens,Metz,0,1
+Lyon,Le Havre,0,0
+Strasbourg,Montpellier,2,2
+Marseille,Toulouse,0,0
+Clermont,Nantes,0,1
+Lorient,Monaco,2,2
+Reims,Brest,1,2
+Monaco,Nice,0,1
+Nantes,Lorient,5,3
+Brest,Lyon,1,0
+Metz,Strasbourg,0,1
+Le Havre,Clermont,2,1
+Lens,Toulouse,2,1
+Montpellier,Rennes,0,0
+Paris SG,Marseille,4,0
+Lille,Reims,1,2
+Strasbourg,Lens,0,1
+Clermont,Paris SG,0,0
+Monaco,Marseille,3,2
+Rennes,Nantes,3,1
+Toulouse,Metz,3,0
+Lorient,Montpellier,0,3
+Le Havre,Lille,0,2
+Nice,Brest,0,0
+Reims,Lyon,2,0
+Strasbourg,Nantes,1,2
+Metz,Nice,0,1
+Reims,Monaco,1,3
+Lens,Lille,1,1
+Lyon,Lorient,3,3
+Rennes,Paris SG,1,3
+Marseille,Le Havre,3,0
+Brest,Toulouse,1,1
+Le Havre,Lens,0,0
+Nice,Marseille,1,0
+Paris SG,Strasbourg,3,0
+Lorient,Rennes,2,1
+Lille,Brest,1,0
+Nantes,Montpellier,2,0
+Toulouse,Reims,1,1
+Monaco,Metz,2,1
+Lyon,Clermont,1,2
+Clermont,Nice,0,1
+Lens,Nantes,4,0
+Reims,Lorient,1,0
+Brest,Paris SG,2,3
+Lille,Monaco,2,0
+Metz,Le Havre,0,0
+Montpellier,Toulouse,3,0
+Rennes,Strasbourg,1,1
+Paris SG,Montpellier,3,0
+Lorient,Lens,0,0
+Marseille,Lille,0,0
+Nice,Rennes,2,0
+Monaco,Brest,2,0
+Toulouse,Le Havre,1,2
+Nantes,Reims,0,1
+Lyon,Metz,1,1
+Strasbourg,Clermont,0,0
+Montpellier,Nice,0,0
+Reims,Paris SG,0,3
+Le Havre,Monaco,0,0
+Lens,Marseille,1,0
+Rennes,Lyon,0,1
+Lille,Toulouse,1,1
+Clermont,Lorient,1,0
+Metz,Nantes,3,1
+Paris SG,Monaco,5,2
+Clermont,Lens,0,3
+Strasbourg,Marseille,1,1
+Nantes,Le Havre,0,0
+Nice,Toulouse,1,0
+Lorient,Metz,2,3
+Montpellier,Brest,1,3
+Rennes,Reims,3,1
+Lyon,Lille,0,2
+Montpellier,Clermont,1,1
+Reims,Strasbourg,2,1
+Lens,Lyon,3,2
+Nantes,Nice,1,0
+Lille,Metz,2,0
+Marseille,Rennes,2,0
+Toulouse,Lorient,1,1
+Le Havre,Paris SG,0,2
+Brest,Clermont,3,0
+Monaco,Montpellier,2,0
+Marseille,Lyon,3,0
+Brest,Strasbourg,1,1
+Montpellier,Lens,0,0
+Rennes,Monaco,1,2
+Paris SG,Nantes,2,1
+Lorient,Marseille,2,4
+Lyon,Toulouse,3,0
+Strasbourg,Le Havre,2,1
+Metz,Brest,0,1
+Clermont,Lille,0,0
+Nice,Reims,2,1
+Monaco,Lyon,0,1
+Le Havre,Nice,3,1
+Lens,Reims,2,0
+Lille,Paris SG,1,1
+Marseille,Clermont,2,1
+Toulouse,Rennes,0,0
+Lorient,Strasbourg,1,2
+Nantes,Brest,0,2
+Metz,Montpellier,0,1
+Brest,Lorient,4,0
+Clermont,Rennes,1,3
+Lyon,Nantes,1,0
+Montpellier,Marseille,1,1
+Nice,Lens,2,0
+Paris SG,Metz,3,1
+Reims,Le Havre,1,0
+Strasbourg,Lille,2,1
+Toulouse,Monaco,1,2
+Marseille,Strasbourg,1,1
+Monaco,Reims,1,3
+Rennes,Nice,2,0
+Lens,Paris SG,0,2
+Le Havre,Lyon,3,1
+Nantes,Clermont,1,2
+Brest,Montpellier,2,0
+Lille,Lorient,3,0
+Metz,Toulouse,0,1
+Lyon,Rennes,2,3
+Nice,Metz,1,0
+Marseille,Monaco,2,2
+Lorient,Le Havre,3,3
+Montpellier,Lille,0,0
+Clermont,Strasbourg,1,1
+Reims,Nantes,0,0
+Toulouse,Lens,0,2
+Paris SG,Brest,2,2
+Strasbourg,Paris SG,1,2
+Rennes,Montpellier,2,1
+Nantes,Lens,0,1
+Brest,Nice,0,0
+Lyon,Marseille,1,0
+Reims,Toulouse,2,3
+Metz,Lorient,1,2
+Lille,Clermont,4,0
+Monaco,Le Havre,1,1
+Marseille,Metz,1,1
+Lens,Strasbourg,3,1
+Paris SG,Lille,3,1
+Le Havre,Rennes,0,1
+Clermont,Brest,1,1
+Lorient,Reims,2,0
+Toulouse,Nantes,1,2
+Montpellier,Lyon,1,2
+Nice,Monaco,2,3
+Lyon,Nice,1,0
+Lille,Le Havre,3,0
+Nantes,Paris SG,0,2
+Rennes,Clermont,3,1
+Montpellier,Metz,3,0
+Reims,Lens,1,1
+Strasbourg,Lorient,1,3
+Monaco,Toulouse,1,2
+Brest,Marseille,1,0
+Metz,Lyon,1,2
+Lorient,Nantes,0,1
+Strasbourg,Brest,0,3
+Lens,Monaco,2,3
+Le Havre,Reims,1,2
+Nice,Clermont,0,0
+Toulouse,Lille,3,1
+Paris SG,Rennes,1,1
+Marseille,Montpellier,4,1
+Monaco,Paris SG,0,0
+Reims,Lille,0,1
+Clermont,Marseille,1,5
+Toulouse,Nice,2,1
+Brest,Le Havre,1,0
+Montpellier,Strasbourg,2,2
+Nantes,Metz,0,2
+Rennes,Lorient,1,2
+Lyon,Lens,0,3
+Nice,Montpellier,1,2
+Lorient,Lyon,0,2
+Lens,Brest,1,0
+Paris SG,Reims,2,2
+Le Havre,Toulouse,1,0
+Metz,Clermont,1,0
+Strasbourg,Monaco,0,1
+Lille,Rennes,2,2
+Marseille,Nantes,2,0
+Toulouse,Lyon,2,3
+Nantes,Strasbourg,1,3
+Lens,Nice,1,3
+Brest,Lille,1,1
+Clermont,Le Havre,2,1
+Monaco,Lorient,2,2
+Reims,Metz,2,1
+Rennes,Marseille,2,0
+Montpellier,Paris SG,2,6
+Lille,Lens,2,1
+Lyon,Reims,1,1
+Metz,Monaco,2,5
+Lorient,Brest,0,1
+Clermont,Toulouse,0,3
+Le Havre,Montpellier,0,2
+Nice,Nantes,1,2
+Strasbourg,Rennes,2,0
+Marseille,Paris SG,0,2
+Lille,Marseille,3,1
+Paris SG,Clermont,1,1
+Lens,Le Havre,1,1
+Brest,Metz,4,3
+Montpellier,Lorient,2,0
+Reims,Nice,0,0
+Toulouse,Strasbourg,0,0
+Monaco,Rennes,1,0
+Nantes,Lyon,1,3
+Metz,Lens,2,1
+Rennes,Toulouse,1,2
+Strasbourg,Reims,3,1
+Lyon,Brest,4,3
+Le Havre,Nantes,0,1
+Clermont,Montpellier,1,1
+Nice,Lorient,3,0
+Nantes,Rennes,0,3
+Lens,Clermont,1,0
+Le Havre,Metz,0,1
+Lille,Strasbourg,1,0
+Reims,Montpellier,1,2
+Brest,Monaco,0,2
+Toulouse,Marseille,2,2
+Paris SG,Lyon,4,1
+Lorient,Paris SG,1,4
+Marseille,Nice,2,2
+Monaco,Lille,1,0
+Montpellier,Nantes,1,1
+Paris SG,Le Havre,3,3
+Marseille,Lens,2,1
+Lyon,Monaco,3,2
+Rennes,Brest,4,5
+Clermont,Reims,4,1
+Lorient,Toulouse,1,2
+Metz,Lille,1,2
+Strasbourg,Nice,1,3
+Toulouse,Montpellier,1,2
+Lens,Lorient,2,0
+Le Havre,Strasbourg,3,1
+Monaco,Clermont,4,1
+Metz,Rennes,2,3
+Brest,Nantes,0,0
+Lille,Lyon,3,4
+Brest,Reims,1,1
+Nice,Le Havre,1,0
+Strasbourg,Metz,2,1
+Paris SG,Toulouse,1,3
+Nantes,Lille,1,2
+Rennes,Lens,1,1
+Marseille,Lorient,3,1
+Clermont,Lyon,0,1
+Montpellier,Monaco,0,2
+Nice,Paris SG,1,2
+Reims,Marseille,1,0
+Toulouse,Brest,0,3
+Reims,Rennes,2,1
+Monaco,Nantes,4,0
+Metz,Paris SG,0,2
+Lyon,Strasbourg,2,1
+Lille,Nice,2,2
+Lens,Montpellier,2,2
+Le Havre,Marseille,1,2
+Lorient,Clermont,5,0
+Le Havre,Paris SG,1,4
+Brest,Marseille,1,5
+Reims,Lille,0,2
+Monaco,St Etienne,1,0
+Rennes,Lyon,3,0
+Toulouse,Nantes,0,0
+Angers,Lens,0,1
+Montpellier,Strasbourg,1,1
+Auxerre,Nice,2,1
+Paris SG,Montpellier,6,0
+Lyon,Monaco,0,2
+Lille,Angers,2,0
+St Etienne,Le Havre,0,2
+Marseille,Reims,2,2
+Strasbourg,Rennes,3,1
+Nice,Toulouse,1,1
+Nantes,Auxerre,2,0
+Lens,Brest,2,0
+Lyon,Strasbourg,4,3
+Brest,St Etienne,4,0
+Montpellier,Nantes,1,3
+Toulouse,Marseille,1,3
+Lille,Paris SG,1,3
+Reims,Rennes,2,1
+Le Havre,Auxerre,3,1
+Angers,Nice,1,4
+Monaco,Lens,1,1
+St Etienne,Lille,1,0
+Marseille,Nice,2,0
+Auxerre,Monaco,0,3
+Paris SG,Brest,3,1
+Rennes,Montpellier,3,0
+Nantes,Reims,1,2
+Strasbourg,Angers,1,1
+Toulouse,Le Havre,2,0
+Lens,Lyon,0,0
+Nice,St Etienne,8,0
+Lille,Strasbourg,3,3
+Rennes,Lens,1,1
+Reims,Paris SG,1,1
+Montpellier,Auxerre,3,2
+Brest,Toulouse,2,0
+Lyon,Marseille,2,3
+Monaco,Le Havre,3,1
+Angers,Nantes,1,1
+Auxerre,Brest,3,0
+Paris SG,Rennes,3,1
+Lens,Nice,0,0
+Le Havre,Lille,0,3
+Monaco,Montpellier,2,1
+Toulouse,Lyon,1,2
+Angers,Reims,1,3
+Nantes,St Etienne,2,2
+Strasbourg,Marseille,1,0
+Marseille,Angers,1,1
+St Etienne,Auxerre,3,1
+Lille,Toulouse,2,1
+Rennes,Monaco,1,2
+Strasbourg,Lens,2,2
+Reims,Montpellier,4,2
+Nice,Paris SG,1,1
+Lyon,Nantes,2,0
+Brest,Le Havre,2,0
+Monaco,Lille,0,0
+Brest,Rennes,1,1
+St Etienne,Lens,0,2
+Paris SG,Strasbourg,4,2
+Toulouse,Angers,1,1
+Nantes,Nice,1,1
+Montpellier,Marseille,0,5
+Le Havre,Lyon,0,4
+Auxerre,Reims,2,1
+Rennes,Le Havre,1,0
+Angers,St Etienne,4,2
+Reims,Brest,1,2
+Lens,Lille,0,2
+Marseille,Paris SG,0,3
+Lyon,Auxerre,2,2
+Montpellier,Toulouse,0,3
+Nice,Monaco,2,1
+Strasbourg,Nantes,3,1
+Lille,Lyon,1,1
+Monaco,Angers,0,1
+Paris SG,Lens,1,0
+Brest,Nice,0,1
+St Etienne,Strasbourg,2,0
+Toulouse,Reims,1,0
+Auxerre,Rennes,4,0
+Le Havre,Montpellier,1,0
+Nantes,Marseille,1,2
+Marseille,Auxerre,1,3
+Angers,Paris SG,2,4
+Lens,Nantes,3,2
+Strasbourg,Monaco,1,3
+Nice,Lille,2,2
+Le Havre,Reims,0,3
+Montpellier,Brest,3,1
+Rennes,Toulouse,0,2
+Lyon,St Etienne,1,0
+Monaco,Brest,3,2
+Paris SG,Toulouse,3,0
+Reims,Lyon,1,1
+Lens,Marseille,1,3
+St Etienne,Montpellier,1,0
+Lille,Rennes,1,0
+Auxerre,Angers,1,0
+Nantes,Le Havre,0,2
+Nice,Strasbourg,2,1
+Reims,Lens,0,2
+Paris SG,Nantes,1,1
+Rennes,St Etienne,5,0
+Brest,Strasbourg,3,1
+Montpellier,Lille,2,2
+Le Havre,Angers,0,1
+Lyon,Nice,4,1
+Toulouse,Auxerre,2,0
+Marseille,Monaco,2,1
+Auxerre,Paris SG,0,0
+Lille,Brest,3,1
+Angers,Lyon,0,3
+Nice,Le Havre,2,1
+Monaco,Toulouse,2,0
+Lens,Montpellier,2,0
+Nantes,Rennes,1,0
+Strasbourg,Reims,0,0
+St Etienne,Marseille,0,2
+Toulouse,St Etienne,2,1
+Marseille,Lille,1,1
+Auxerre,Lens,2,2
+Reims,Monaco,0,0
+Paris SG,Lyon,3,1
+Rennes,Angers,2,0
+Brest,Nantes,4,1
+Montpellier,Nice,2,2
+Le Havre,Strasbourg,0,3
+Monaco,Paris SG,2,4
+Nice,Rennes,3,2
+St Etienne,Reims,3,1
+Lille,Nantes,1,1
+Lyon,Montpellier,1,0
+Marseille,Le Havre,5,1
+Strasbourg,Auxerre,3,1
+Angers,Brest,2,0
+Lens,Toulouse,0,1
+Nantes,Monaco,2,2
+Auxerre,Lille,0,0
+Brest,Lyon,2,1
+Reims,Nice,2,4
+Rennes,Marseille,1,2
+Toulouse,Strasbourg,1,2
+Le Havre,Lens,1,2
+Montpellier,Angers,1,3
+Paris SG,St Etienne,2,1
+Montpellier,Monaco,2,1
+Lille,Nice,2,1
+Lens,Paris SG,1,2
+Rennes,Brest,1,2
+Lyon,Toulouse,0,0
+Marseille,Strasbourg,1,1
+Reims,Le Havre,1,1
+Angers,Auxerre,2,0
+St Etienne,Nantes,1,1
+Auxerre,St Etienne,1,1
+Monaco,Rennes,3,2
+Strasbourg,Lille,2,1
+Paris SG,Reims,1,1
+Le Havre,Brest,0,1
+Lens,Angers,1,0
+Nantes,Lyon,1,1
+Toulouse,Montpellier,1,2
+Nice,Marseille,2,0
+Montpellier,Lens,0,2
+Brest,Paris SG,2,5
+Monaco,Auxerre,4,2
+Lille,St Etienne,4,1
+Rennes,Strasbourg,1,0
+Reims,Nantes,1,2
+Marseille,Lyon,3,2
+Toulouse,Nice,1,1
+Angers,Le Havre,1,1
+Nantes,Brest,0,2
+Paris SG,Monaco,4,1
+Nice,Lens,2,0
+Lille,Le Havre,1,2
+St Etienne,Rennes,0,2
+Angers,Marseille,0,2
+Strasbourg,Montpellier,2,0
+Lyon,Reims,4,0
+Auxerre,Toulouse,2,2
+Brest,Auxerre,2,2
+Marseille,St Etienne,5,1
+Monaco,Nantes,7,1
+Toulouse,Paris SG,0,1
+Reims,Angers,0,1
+Montpellier,Lyon,1,4
+Le Havre,Nice,1,3
+Lens,Strasbourg,0,2
+Rennes,Lille,0,2
+Rennes,Reims,1,0
+Lille,Monaco,2,1
+St Etienne,Angers,3,3
+Auxerre,Marseille,3,0
+Nantes,Lens,3,1
+Le Havre,Toulouse,1,4
+Nice,Montpellier,2,0
+Strasbourg,Brest,0,0
+Lyon,Paris SG,2,3
+Monaco,Reims,3,0
+Paris SG,Lille,4,1
+St Etienne,Nice,1,3
+Lens,Le Havre,3,4
+Lyon,Brest,2,1
+Angers,Toulouse,0,4
+Auxerre,Strasbourg,0,1
+Montpellier,Rennes,0,4
+Marseille,Nantes,2,0
+Toulouse,Monaco,1,1
+Marseille,Lens,0,1
+Rennes,Paris SG,1,4
+Lille,Montpellier,1,0
+Brest,Angers,2,0
+Le Havre,St Etienne,1,1
+Nantes,Strasbourg,0,1
+Reims,Auxerre,0,2
+Nice,Lyon,0,2
+Nice,Auxerre,1,1
+Angers,Monaco,0,2
+Nantes,Lille,1,0
+Lens,Rennes,1,0
+Lyon,Le Havre,4,2
+Brest,Reims,0,0
+Montpellier,St Etienne,0,2
+Strasbourg,Toulouse,2,1
+Paris SG,Marseille,3,1
+Strasbourg,Lyon,4,2
+St Etienne,Paris SG,1,6
+Monaco,Nice,2,1
+Reims,Marseille,3,1
+Toulouse,Brest,2,4
+Angers,Rennes,0,3
+Auxerre,Montpellier,1,0
+Le Havre,Nantes,3,2
+Lille,Lens,1,0
+Nice,Nantes,1,2
+Brest,Monaco,2,1
+Paris SG,Angers,1,0
+Lyon,Lille,2,1
+Marseille,Toulouse,3,2
+Rennes,Auxerre,0,1
+Lens,St Etienne,1,0
+Montpellier,Le Havre,0,2
+Reims,Strasbourg,0,1
+Lens,Reims,0,2
+Toulouse,Lille,1,2
+Strasbourg,Nice,2,2
+Monaco,Marseille,3,0
+Auxerre,Lyon,1,3
+Le Havre,Rennes,1,5
+St Etienne,Brest,3,3
+Angers,Montpellier,2,0
+Rennes,Nantes,2,1
+Paris SG,Le Havre,2,1
+Monaco,Strasbourg,0,0
+Marseille,Montpellier,5,1
+Lille,Auxerre,3,1
+Brest,Lens,1,3
+Nice,Angers,2,1
+Reims,Toulouse,1,0
+St Etienne,Lyon,2,1
+Nantes,Paris SG,1,1
+Paris SG,Nice,1,3
+Le Havre,Monaco,1,1
+Strasbourg,St Etienne,3,1
+Lyon,Rennes,4,1
+Marseille,Brest,4,1
+Nantes,Toulouse,0,0
+Angers,Lille,0,2
+Lens,Auxerre,0,4
+Montpellier,Reims,0,0
+Nice,Reims,1,0
+Strasbourg,Paris SG,2,1
+Toulouse,Rennes,2,1
+St Etienne,Monaco,1,3
+Nantes,Angers,0,1
+Auxerre,Le Havre,1,2
+Brest,Montpellier,1,0
+Lyon,Lens,1,2
+Lille,Marseille,1,1
+Toulouse,Lens,1,1
+Reims,St Etienne,0,2
+Montpellier,Paris SG,1,4
+Monaco,Lyon,2,0
+Rennes,Nice,2,0
+Brest,Lille,2,0
+Auxerre,Nantes,1,1
+Angers,Strasbourg,2,1
+Le Havre,Marseille,1,3
+Strasbourg,Le Havre,2,3
+St Etienne,Toulouse,2,3
+Paris SG,Auxerre,3,1
+Nantes,Montpellier,3,0
+Nice,Brest,6,0
+Lyon,Angers,2,0
+Lille,Reims,2,1
+Lens,Monaco,4,0
+Marseille,Rennes,4,2
+Rennes,Marseille,1,0
+Lens,Lyon,0,1
+Monaco,Le Havre,3,1
+Nice,Toulouse,0,1
+Metz,Strasbourg,0,1
+Auxerre,Lorient,1,0
+Nantes,Paris SG,0,1
+Brest,Lille,3,3
+Angers,Paris FC,1,0
+Paris SG,Angers,1,0
+Marseille,Paris FC,5,2
+Nice,Auxerre,3,1
+Lyon,Metz,3,0
+Lorient,Rennes,4,0
+Le Havre,Lens,1,2
+Strasbourg,Nantes,1,0
+Toulouse,Brest,2,0
+Lille,Monaco,1,0
+Lens,Brest,3,1
+Lorient,Lille,1,7
+Nantes,Auxerre,1,0
+Toulouse,Paris SG,3,6
+Paris FC,Metz,3,2
+Monaco,Strasbourg,3,2
+Lyon,Marseille,1,0
+Angers,Rennes,1,1
+Le Havre,Nice,3,1
+Marseille,Lorient,4,0
+Auxerre,Monaco,1,2
+Nice,Nantes,1,0
+Lille,Toulouse,2,1
+Strasbourg,Le Havre,1,0
+Paris SG,Lens,2,0
+Rennes,Lyon,3,1
+Brest,Paris FC,1,2
+Metz,Angers,1,1
+Lyon,Angers,1,0
+Nantes,Rennes,2,2
+Lens,Lille,3,0
+Brest,Nice,4,1
+Paris FC,Strasbourg,2,3
+Auxerre,Toulouse,1,0
+Le Havre,Lorient,1,1
+Monaco,Metz,5,2
+Marseille,Paris SG,1,0
+Strasbourg,Marseille,1,2
+Paris SG,Auxerre,2,0
+Lorient,Monaco,3,1
+Toulouse,Nantes,2,2
+Nice,Paris FC,1,1
+Angers,Brest,0,2
+Lille,Lyon,0,1
+Metz,Le Havre,0,0
+Rennes,Lens,0,0
+Paris FC,Lorient,2,0
+Auxerre,Lens,1,2
+Brest,Nantes,0,0
+Metz,Marseille,0,3
+Lyon,Toulouse,1,2
+Le Havre,Rennes,2,2
+Monaco,Nice,2,2
+Strasbourg,Angers,5,0
+Lille,Paris SG,1,1
+Paris SG,Strasbourg,3,3
+Angers,Monaco,1,1
+Marseille,Le Havre,6,2
+Nice,Lyon,3,2
+Lens,Paris FC,2,1
+Lorient,Brest,3,3
+Rennes,Auxerre,2,2
+Toulouse,Metz,4,0
+Nantes,Lille,0,2
+Paris FC,Nantes,1,2
+Lens,Marseille,2,1
+Brest,Paris SG,0,3
+Monaco,Toulouse,1,0
+Lille,Metz,6,1
+Angers,Lorient,2,0
+Auxerre,Le Havre,0,1
+Rennes,Nice,1,2
+Lyon,Strasbourg,2,1
+Paris FC,Lyon,3,3
+Nantes,Monaco,3,5
+Toulouse,Rennes,2,2
+Strasbourg,Auxerre,3,0
+Marseille,Angers,2,2
+Nice,Lille,2,0
+Metz,Lens,2,0
+Lorient,Paris SG,1,1
+Le Havre,Brest,1,0
+Paris SG,Nice,1,0
+Monaco,Paris FC,0,1
+Auxerre,Marseille,0,1
+Brest,Lyon,0,0
+Toulouse,Le Havre,0,0
+Nantes,Metz,0,2
+Lille,Angers,1,0
+Lens,Lorient,3,0
+Rennes,Strasbourg,4,1
+Paris FC,Rennes,0,1
+Marseille,Brest,3,0
+Le Havre,Nantes,1,1
+Monaco,Lens,1,4
+Lyon,Paris SG,2,3
+Strasbourg,Lille,2,0
+Lorient,Toulouse,1,1
+Angers,Auxerre,2,0
+Metz,Nice,2,1
+Nice,Marseille,1,5
+Lens,Strasbourg,1,0
+Rennes,Monaco,4,1
+Paris SG,Le Havre,3,0
+Auxerre,Lyon,0,0
+Brest,Metz,3,2
+Nantes,Lorient,1,1
+Toulouse,Angers,0,1
+Lille,Paris FC,4,2
+Metz,Rennes,0,1
+Paris FC,Auxerre,1,1
+Monaco,Paris SG,1,0
+Marseille,Toulouse,2,2
+Lyon,Nantes,3,0
+Lorient,Nice,3,1
+Strasbourg,Brest,1,2
+Angers,Lens,1,2
+Le Havre,Lille,0,1
+Brest,Monaco,1,0
+Lille,Marseille,1,0
+Nantes,Lens,1,2
+Toulouse,Strasbourg,1,0
+Paris SG,Rennes,5,0
+Lorient,Lyon,1,0
+Le Havre,Paris FC,0,0
+Auxerre,Metz,3,1
+Nice,Angers,0,1
+Angers,Nantes,4,1
+Rennes,Brest,3,1
+Metz,Paris SG,2,3
+Paris FC,Toulouse,0,3
+Marseille,Monaco,1,0
+Strasbourg,Lorient,0,0
+Lens,Nice,2,0
+Auxerre,Lille,3,4
+Lyon,Le Havre,1,0
+Toulouse,Lens,0,3
+Monaco,Lyon,1,3
+Nice,Strasbourg,1,1
+Lille,Rennes,0,2
+Paris SG,Paris FC,2,1
+Lorient,Metz,1,1
+Le Havre,Angers,2,1
+Brest,Auxerre,2,0
+Marseille,Nantes,0,2
+Monaco,Lorient,1,3
+Paris SG,Lille,3,0
+Lens,Auxerre,1,0
+Toulouse,Nice,5,1
+Angers,Marseille,2,5
+Lyon,Brest,2,1
+Rennes,Le Havre,1,1
+Nantes,Paris FC,1,2
+Strasbourg,Metz,2,1
+Auxerre,Paris SG,0,1
+Rennes,Lorient,0,2
+Le Havre,Monaco,0,0
+Marseille,Lens,3,1
+Lille,Strasbourg,1,4
+Paris FC,Angers,0,0
+Metz,Lyon,2,5
+Brest,Toulouse,0,2
+Nantes,Nice,1,4
+Lens,Le Havre,1,0
+Paris FC,Marseille,2,2
+Lorient,Nantes,2,1
+Monaco,Rennes,4,0
+Strasbourg,Paris SG,1,2
+Toulouse,Auxerre,0,0
+Nice,Brest,2,2
+Angers,Metz,1,0
+Lyon,Lille,1,0
+Metz,Lille,0,0
+Lens,Rennes,3,1
+Brest,Lorient,2,0
+Nantes,Lyon,0,1
+Paris SG,Marseille,5,0
+Le Havre,Strasbourg,2,1
+Auxerre,Paris FC,0,0
+Angers,Toulouse,1,0
+Nice,Monaco,0,0
+Rennes,Paris SG,3,1
+Monaco,Nantes,3,1
+Marseille,Strasbourg,2,2
+Lille,Brest,1,1
+Paris FC,Lens,0,5
+Lorient,Angers,2,0
+Metz,Auxerre,1,3
+Le Havre,Toulouse,2,1
+Lyon,Nice,2,0
+Brest,Marseille,2,0
+Lens,Monaco,2,3
+Toulouse,Paris FC,1,1
+Paris SG,Metz,3,0
+Auxerre,Rennes,0,3
+Angers,Lille,0,1
+Nantes,Le Havre,2,0
+Nice,Lorient,3,3
+Strasbourg,Lyon,3,1
+Strasbourg,Lens,1,1
+Rennes,Toulouse,1,0
+Monaco,Angers,2,0
+Le Havre,Paris SG,0,1
+Paris FC,Nice,1,0
+Lille,Nantes,1,0
+Lorient,Auxerre,2,2
+Metz,Brest,0,1
+Marseille,Lyon,3,2
+Paris SG,Monaco,1,3
+Nantes,Angers,0,1
+Auxerre,Strasbourg,0,0
+Toulouse,Marseille,0,1
+Lens,Metz,3,0
+Brest,Le Havre,2,0
+Lille,Lorient,1,1
+Nice,Rennes,0,4
+Lyon,Paris FC,1,1
+Marseille,Auxerre,1,0
+Lorient,Lens,2,1
+Angers,Nice,0,2
+Monaco,Brest,2,0
+Strasbourg,Paris FC,0,0
+Le Havre,Lyon,0,0
+Metz,Toulouse,3,4
+Rennes,Lille,1,2
+Lens,Angers,5,1
+Auxerre,Brest,3,0
+Nice,Paris SG,0,4
+Toulouse,Lorient,1,0
+Lyon,Monaco,1,2
+Marseille,Lille,1,2
+Paris FC,Le Havre,3,2
+Rennes,Metz,0,0
+Nantes,Strasbourg,2,3
+Paris SG,Toulouse,3,1
+Lille,Lens,3,0
+Brest,Rennes,3,4
+Strasbourg,Nice,3,1
+Angers,Lyon,0,0
+Le Havre,Auxerre,1,1
+Lorient,Paris FC,1,1
+Metz,Nantes,0,0
+Monaco,Marseille,2,1
+Paris FC,Monaco,4,1
+Marseille,Metz,3,1
+Rennes,Angers,2,1
+Auxerre,Nantes,0,0
+Nice,Le Havre,1,1
+Toulouse,Lille,0,4
+Lyon,Lorient,2,0
+Lens,Toulouse,3,2
+Lorient,Marseille,2,0
+Angers,Le Havre,1,1
+Lille,Nice,0,0
+Paris SG,Lyon,1,2
+Strasbourg,Rennes,0,3
+Metz,Paris FC,1,3
+Monaco,Auxerre,2,2
+Nantes,Brest,1,1
+Paris SG,Nantes,3,0
+Brest,Lens,3,3
+Angers,Paris SG,0,3
+Lyon,Auxerre,3,2
+Toulouse,Monaco,2,2
+Rennes,Nantes,2,1
+Paris FC,Lille,0,1
+Marseille,Nice,1,1
+Lorient,Strasbourg,2,3
+Le Havre,Metz,4,4
+Nantes,Marseille,3,0
+Paris SG,Lorient,2,2
+Metz,Monaco,1,2
+Nice,Lens,1,1
+Lille,Le Havre,1,1
+Auxerre,Angers,3,1
+Paris FC,Brest,4,0
+Strasbourg,Toulouse,1,2
+Lyon,Rennes,4,2
+Lens,Nantes,1,0
+Toulouse,Lyon,2,1
+Paris SG,Brest,1,0
+Monaco,Lille,0,1
+Rennes,Paris FC,2,1
+Le Havre,Marseille,0,1
+Auxerre,Nice,2,1
+Angers,Strasbourg,1,1
+Metz,Lorient,0,4
+Brest,Strasbourg,1,2
+Lens,Paris SG,0,2
+Strasbourg,Monaco,5,4
+Paris FC,Paris SG,2,1
+Nice,Metz,0,0
+Nantes,Toulouse,0,0
+Marseille,Rennes,3,1
+Lorient,Le Havre,0,2
+Lille,Auxerre,0,2
+Brest,Angers,1,1
+Lyon,Lens,0,4
+Marseille,Strasbourg,4,0
+Troyes,Paris FC,0,0
+Lens,Auxerre,5,2
+Le Mans,Brest,2,2
+Nice,Lorient,0,0
+Toulouse,Lyon,0,2
+Rennes,Paris SG,2,2
+Angers,Lille,0,2
+Le Havre,Monaco,0,1
+Lille,Paris SG,2,2
+Strasbourg,Lens,2,1
+Auxerre,Angers,1,3
+Brest,Toulouse,2,2
+Lorient,Troyes,1,2
+Lyon,Le Havre,1,1
+Monaco,Marseille,2,0
+Rennes,Le Mans,3,2
+Paris FC,Nice,3,0
+Toulouse,Lille,0,1
+Lyon,Auxerre,3,1
+Paris SG,Monaco,1,2
+Lens,Lorient,0,1
+Le Havre,Brest,1,2
+Nice,Le Mans,1,1
+Marseille,Paris FC,2,3
+Troyes,Strasbourg,2,6
+Angers,Rennes,1,2
+Rennes,Marseille,1,0
+Strasbourg,Monaco,1,1
+Auxerre,Nice,1,0
+Le Havre,Angers,0,0
+Lorient,Toulouse,2,2
+Paris FC,Lyon,0,0
+Lille,Troyes,2,0
+Le Mans,Lens,2,2
+Brest,Paris SG,0,1
+Monaco,Lens,2,1
+Lyon,Rennes,4,0
+Paris FC,Strasbourg,2,1
+Angers,Troyes,2,0
+Le Mans,Lorient,2,1
+Toulouse,Le Havre,3,2
+Nice,Lille,2,1
+Auxerre,Brest,2,1
+Marseille,Paris SG,1,2
+Lens,Lyon,2,1
+Lille,Le Havre,1,0
+Brest,Angers,5,1
+Lorient,Paris FC,1,0
+Monaco,Toulouse,2,2
+Paris SG,Le Mans,3,1
+Nice,Strasbourg,2,1
+Rennes,Auxerre,4,1
+Troyes,Marseille,0,2
+Le Mans,Toulouse,0,3
+Troyes,Lens,1,3
+Lille,Brest,1,1
+Strasbourg,Paris SG,1,3
+Angers,Marseille,2,5
+Le Havre,Auxerre,1,3
+Lorient,Monaco,1,0
+Paris FC,Rennes,4,3
+Lyon,Nice,2,1
+Brest,Nice,1,2
+Lens,Paris FC,2,1
+Toulouse,Troyes,0,0
+Rennes,Strasbourg,3,0
+Marseille,Le Havre,4,3
+Angers,Lorient,0,0
+Monaco,Lille,1,1
+Auxerre,Le Mans,1,1
+Paris SG,Lyon,2,0
+Le Havre,Paris SG,1,5
+Nice,Rennes,5,2
+Lille,Lens,1,0
+Troyes,Le Mans,2,0
+Lyon,Angers,2,0
+Strasbourg,Auxerre,5,1
+Paris FC,Monaco,3,1
+Marseille,Toulouse,2,0
+Lorient,Brest,0,2
+Toulouse,Strasbourg,3,1
+Auxerre,Paris FC,0,1
+Paris SG,Troyes,1,0
+Le Mans,Monaco,1,1
+Lens,Marseille,1,2
+Le Havre,Lorient,0,2
+Rennes,Lille,1,2
+Angers,Nice,0,2
+Brest,Lyon,2,0
+Troyes,Le Havre,3,1
+Nice,Paris SG,2,3
+Lens,Toulouse,1,1
+Lille,Lyon,0,1
+Monaco,Auxerre,1,1
+Strasbourg,Brest,0,1
+Lorient,Rennes,1,1
+Marseille,Le Mans,2,3
+Paris FC,Angers,4,0
+Brest,Paris FC,1,0
+Paris SG,Lorient,2,0
+Angers,Lens,2,5
+Le Havre,Strasbourg,1,3
+Le Mans,Lille,2,1
+Nice,Troyes,4,1
+Lyon,Monaco,1,3
+Auxerre,Marseille,0,2
+Toulouse,Rennes,3,2
+Toulouse,Paris SG,0,2
+Lille,Auxerre,1,1
+Lens,Le Havre,0,1
+Monaco,Angers,2,1
+Paris FC,Le Mans,0,0
+Strasbourg,Lorient,0,2
+Troyes,Lyon,1,2
+Rennes,Brest,4,3
+Marseille,Nice,1,0
+Auxerre,Toulouse,1,1
+Le Havre,Le Mans,2,0
+Paris SG,Paris FC,2,0
+Angers,Strasbourg,1,0
+Brest,Troyes,0,1
+Nice,Lens,1,2
+Rennes,Monaco,4,2
+Lorient,Lille,2,0
+Lyon,Marseille,1,2
