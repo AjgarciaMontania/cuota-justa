@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cuota justa — probabilidades de partido</title>
+<meta name="claude:search" content="Herramienta para estimar la probabilidad de victoria, empate o derrota en un partido de fútbol. Combina un modelo Elo, un modelo de goles Poisson y una regresión logística multiclase entrenada en el navegador, y compara con las cuotas de una casa de apuestas para calcular valor esperado y Kelly. Parecida a un simulador de predicción deportiva.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#E8EDF0;--surf:#F6F8F9;--ink:#10202B;--mut:#5B6B76;--line:#C5CFD6;--h:#0F6E56;--d:#8B99A3;--a:#B4233C;--gold:#B87F00;--ok:#0F6E56;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E171D;--surf:#16232B;--ink:#E4ECF0;--mut:#93A4AF;--line:#2B3D48;--h:#35C49B;--d:#6F8190;--a:#F0627A;--gold:#F2B83A;--ok:#35C49B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E171D;--surf:#16232B;--ink:#E4ECF0;--mut:#93A4AF;--line:#2B3D48;--h:#35C49B;--d:#6F8190;--a:#F0627A;--gold:#F2B83A;--ok:#35C49B;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:980px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.02;font-weight:800;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:1.15rem;margin:0 0 12px;font-weight:600}
+p.lead{color:var(--mut);max-width:60ch;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:300px 1fr;gap:18px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.box{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:16px}
+label{display:block;font-size:.85rem;color:var(--mut);margin:10px 0 4px}
+select,input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:9px 10px}
+select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--h);outline-offset:1px}
+.odds{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+button{font:inherit;font-weight:600;background:var(--ink);color:var(--bg);border:0;border-radius:6px;padding:10px 14px;cursor:pointer;margin-top:10px}
+.bar{display:flex;height:64px;border-radius:6px;overflow:hidden;margin:6px 0 10px;position:relative}
+.bar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:1.25rem;transition:width .35s}
+.bar::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:rgba(255,255,255,.55)}
+.names{display:flex;justify-content:space-between;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:right;padding:7px 6px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mut)}
+.pos{color:var(--ok);font-weight:600}.neg{color:var(--a)}
+.tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:.8rem;font-weight:600;background:var(--gold);color:#fff}
+.mut{color:var(--mut);font-size:.88rem}
+.row{display:grid;gap:18px;margin-top:18px}
+textarea{height:120px;font:12px/1.4 ui-monospace,Menlo,monospace}
+.pk{margin:0;padding:6px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-weight:600;min-width:62px}.pk.sel{background:var(--h);color:#fff;border-color:var(--h)}
+#addman{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<main>
+<h1>Cuota justa</h1>
+<p class="lead">Estima la probabilidad de cada resultado con tres modelos (Elo, goles Poisson y una regresión entrenada aquí mismo) y la compara con la cuota de la casa para ver si hay valor.</p>
+
+<div class="grid">
+ <section class="box">
+  <h2>Partido</h2>
+  <label for="liga">Liga</label><select id="liga"></select>
+  <label for="home">Local</label><select id="home"></select>
+  <label for="away">Visitante</label><select id="away"></select>
+  <h2 style="margin-top:18px">Cuotas de la casa</h2>
+  <div class="odds">
+   <div><label for="o1">Local</label><input id="o1" type="number" step="0.01" min="1.01" value="2.10"></div>
+   <div><label for="ox">Empate</label><input id="ox" type="number" step="0.01" min="1.01" value="3.40"></div>
+   <div><label for="o2">Visitante</label><input id="o2" type="number" step="0.01" min="1.01" value="3.60"></div>
+  </div>
+ </section>
+
+ <section class="box" aria-live="polite">
+  <h2>Probabilidad combinada</h2>
+  <div class="names"><span id="nh"></span><span id="na"></span></div>
+  <div class="bar" id="bar" role="img"></div>
+  <table id="models"></table>
+  <h2 style="margin-top:18px">Valor frente a la casa</h2>
+  <table id="value"></table>
+  <p class="mut" id="vnote"></p>
+  <div id="addman" aria-label="Añadir a la combinada"></div>
+ </section>
+</div>
+
+<section class="box" id="sec-pred" style="margin-top:18px" hidden>
+ <h2>Próximos partidos</h2>
+ <p class="mut" id="pmodel"></p>
+ <div style="overflow-x:auto"><table id="pred"></table></div>
+</section>
+<section class="box" id="sec-slip" style="margin-top:18px">
+ <h2>Tu combinada</h2>
+ <p class="mut" id="slipempty">Toca una probabilidad en «Próximos partidos» (o un botón «+» de la calculadora) para añadir una selección.</p>
+ <div style="overflow-x:auto"><table id="slip"></table></div>
+ <div id="slipres"></div>
+ <label for="nauto">¿Cuántos partidos quieres en tu apuesta?</label>
+ <input id="nauto" type="number" min="1" max="15" value="4">
+ <div style="display:flex;gap:8px;flex-wrap:wrap">
+  <button id="auto">Armar apuesta con el modelo</button><button id="slipclr">Vaciar</button>
+ </div>
+ <p class="mut" id="slipmsg"></p>
+</section>
+<section class="box" id="sec-seg" style="margin-top:18px" hidden>
+ <h2>Seguimiento en vivo</h2>
+ <p class="mut" id="segtxt"></p>
+</section>
+<section class="box" id="sec-bt" style="margin-top:18px" hidden>
+ <h2>Qué modelo funciona mejor</h2>
+ <p class="mut" id="btnote"></p>
+ <div style="overflow-x:auto"><table id="bt"></table></div>
+ <p class="mut">Log-loss, Brier y RPS: menor es mejor. ROI: resultado de apostar 1 unidad cuando el modelo ve más de 5 % de ventaja sobre la cuota (entre paréntesis, el intervalo del 95 %). CLV: cuánto mejor fue tu cuota frente a la de cierre; si es positivo de forma sostenida, hay ventaja real.</p>
+</section>
+
+<div class="row">
+ <section class="box">
+  <h2>Calidad del modelo</h2>
+  <table id="metrics"></table>
+  <p class="mut">Se entrena con el 80 % más antiguo de los partidos y se evalúa en el 20 % más reciente. Un log-loss menor que el de la base indica que el modelo aporta información.</p>
+ </section>
+ <section class="box">
+  <h2>Tus datos</h2>
+  <p class="mut">Un partido por línea: local,visitante,goles local,goles visitante, en orden cronológico. Se cargan solos desde la carpeta data/ del repositorio, que se actualiza cada semana. Si no hay datos todavía, se usan partidos simulados. También puedes pegar los tuyos.</p>
+  <textarea id="data" spellcheck="false"></textarea>
+  <button id="train">Reentrenar con estos datos</button>
+  <p class="mut" id="msg"></p>
+ </section>
+</div>
+<p class="mut" style="margin-top:22px;max-width:70ch">Aviso: las casas incluyen un margen y sus cuotas ya recogen mucha información, así que un modelo casero rara vez las supera de forma sostenida. Esto es una herramienta de análisis, no una promesa de ganancias. Solo para mayores de 18 años; apuesta únicamente dinero que puedas perder.</p>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const pct=x=>(x*100).toFixed(1)+" %";
+function rng(s){return()=>(s=(s*1664525+1013904223)%4294967296)/4294967296}
+function poisSample(l,r){const L=Math.exp(-l);let k=0,p=1;do{k++;p*=r()}while(p>L);return k-1}
+
+/* Datos de demostración simulados */
+function demo(){
+ const names=["Águilas","Bravos","Cóndores","Delfines","Estrellas","Fénix","Guerreros","Halcones","Jaguares","Leones"];
+ const att=[1.35,1.1,1.0,0.9,1.2,0.8,1.05,0.85,1.25,0.95],def=[0.8,1.0,1.1,1.2,0.9,1.25,1.0,1.15,0.85,1.05];
+ const r=rng(7),out=[];
+ for(let k=0;k<4;k++)for(let i=0;i<10;i++)for(let j=0;j<10;j++)if(i!==j)
+  out.push([names[i],names[j],poisSample(1.5*att[i]*def[j],r),poisSample(1.15*att[j]*def[i],r)].join(","));
+ return out.join("\n");
+}
+function parse(t){
+ return t.split(/\n/).map(l=>l.split(",").map(s=>s.trim())).filter(c=>c.length>=4&&c[0]&&c[1]&&!isNaN(c[2])&&!isNaN(c[3])&&c[2]!==""&&c[3]!=="")
+  .map(c=>({h:c[0],a:c[1],hg:+c[2],ag:+c[3]}));
+}
+
+/* Estado por equipo: Elo, forma de los últimos 5 y goles */
+function newT(){return{elo:1500,f:[],gf:0,ga:0,n:0}}
+function upd(t,f,a){t.f.push([f>a?3:f==a?1:0,f-a]);if(t.f.length>5)t.f.shift();t.gf+=f;t.ga+=a;t.n++}
+function feat(h,a){
+ const fm=t=>t.f.length?t.f.reduce((s,r)=>s+r[0],0)/t.f.length:1.3;
+ const gd=t=>t.f.length?t.f.reduce((s,r)=>s+r[1],0)/t.f.length:0;
+ return[(h.elo-a.elo)/400,(fm(h)-fm(a))/3,(gd(h)-gd(a))/2];
+}
+function build(ms){
+ const T={},rows=[];
+ const g=n=>T[n]||(T[n]=newT());
+ for(const m of ms){
+  const h=g(m.h),a=g(m.a);
+  rows.push({x:feat(h,a),y:m.hg>m.ag?0:m.hg==m.ag?1:2});
+  const eh=1/(1+Math.pow(10,(a.elo-h.elo-60)/400)),s=m.hg>m.ag?1:m.hg==m.ag?.5:0;
+  const k=20*(1+Math.log(1+Math.abs(m.hg-m.ag)));
+  h.elo+=k*(s-eh);a.elo-=k*(s-eh);
+  upd(h,m.hg,m.ag);upd(a,m.ag,m.hg);
+ }
+ return{T,rows};
+}
+
+/* Regresión logística multiclase (softmax) con descenso de gradiente */
+function soft(W,x){
+ const z=W.map(w=>w[0]+w[1]*x[0]+w[2]*x[1]+w[3]*x[2]),m=Math.max(...z),e=z.map(v=>Math.exp(v-m)),s=e[0]+e[1]+e[2];
+ return e.map(v=>v/s);
+}
+function train(rows){
+ const W=[[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+ for(let ep=0;ep<800;ep++){
+  const G=[[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+  for(const r of rows){
+   const p=soft(W,r.x);
+   for(let k=0;k<3;k++){const d=p[k]-(r.y===k?1:0);G[k][0]+=d;for(let i=0;i<3;i++)G[k][i+1]+=d*r.x[i]}
+  }
+  for(let k=0;k<3;k++)for(let i=0;i<4;i++)W[k][i]-=0.4*(G[k][i]/rows.length+(i?0.01*W[k][i]:0));
+ }
+ return W;
+}
+function evalSet(rows,fn){
+ let ll=0,ok=0;
+ for(const r of rows){const p=fn(r);ll-=Math.log(Math.max(p[r.y],1e-9));if(p.indexOf(Math.max(...p))===r.y)ok++}
+ return[ll/rows.length,ok/rows.length];
+}
+
+/* Poisson: fuerza de ataque y defensa */
+function poissonProbs(L,h,a){
+ const avgT=(L.hg+L.ag)/2;
+ const ah=(h.gf/h.n)/avgT,dh=(h.ga/h.n)/avgT,aa=(a.gf/a.n)/avgT,da=(a.ga/a.n)/avgT;
+ const lh=L.hg*ah*da,la=L.ag*aa*dh;
+ const pm=(l,k)=>{let p=Math.exp(-l);for(let i=1;i<=k;i++)p*=l/i;return p};
+ let w=0,d=0,l=0,o25=0,btts=0;
+ for(let i=0;i<=9;i++)for(let j=0;j<=9;j++){
+  const p=pm(lh,i)*pm(la,j);
+  if(i>j)w+=p;else if(i===j)d+=p;else l+=p;
+  if(i+j>2)o25+=p;if(i>0&&j>0)btts+=p;
+ }
+ const s=w+d+l;
+ return{p:[w/s,d/s,l/s],lh,la,o25,btts};
+}
+
+let S=null;
+function run(){
+ const ms=parse($("data").value);
+ if(ms.length<30){$("msg").textContent="Hacen falta al menos 30 partidos con el formato local,visitante,goles,goles.";return}
+ const{T,rows}=build(ms);
+ const cut=Math.floor(rows.length*.8),tr=rows.slice(0,cut),te=rows.slice(cut);
+ const W=train(tr);
+ const fr=[0,0,0];tr.forEach(r=>fr[r.y]++);const base=fr.map(v=>v/tr.length);
+ const [llM,acM]=evalSet(te,r=>soft(W,r.x)),[llB,acB]=evalSet(te,()=>base);
+ const L={hg:ms.reduce((s,m)=>s+m.hg,0)/ms.length,ag:ms.reduce((s,m)=>s+m.ag,0)/ms.length};
+ S={T,W,L};
+ $("metrics").innerHTML=`<tr><th>Modelo</th><th>Log-loss</th><th>Acierto</th></tr>
+  <tr><td>Base (frecuencias)</td><td>${llB.toFixed(3)}</td><td>${pct(acB)}</td></tr>
+  <tr><td>Regresión softmax</td><td class="${llM<llB?"pos":"neg"}">${llM.toFixed(3)}</td><td>${pct(acM)}</td></tr>`;
+ const names=Object.keys(T).sort();
+ for(const id of ["home","away"]){const el=$(id),v=el.value;el.innerHTML=names.map(n=>`<option>${n}</option>`).join("");el.value=names.includes(v)?v:names[id==="home"?0:1]}
+ $("msg").textContent=`Entrenado con ${tr.length} partidos, evaluado con ${te.length}.`;
+ predict();
+}
+function predict(){
+ if(!S)return;
+ const hn=$("home").value,an=$("away").value;
+ if(hn===an){$("vnote").textContent="Elige dos equipos distintos.";return}
+ const h=S.T[hn],a=S.T[an];
+ const eh=1/(1+Math.pow(10,(a.elo-h.elo-60)/400));
+ const ml=soft(S.W,feat(h,a)),po=poissonProbs(S.L,h,a);
+ const mix=ml.map((v,i)=>(v+po.p[i])/2);
+ $("nh").textContent=hn;$("na").textContent=an;
+ CUR={id:hn+"|"+an,n:hn+" – "+an,txt:[hn+" gana","Empate",an+" gana"],p:mix,o:[null,null,null]};
+ $("addman").innerHTML=[0,1,2].map(i=>`<button class="pk" onclick="addMan(${i})">+ ${CUR.txt[i]}</button>`).join("");
+ $("bar").setAttribute("aria-label",`${hn} ${pct(mix[0])}, empate ${pct(mix[1])}, ${an} ${pct(mix[2])}`);
+ $("bar").innerHTML=`<div style="width:${mix[0]*100}%;background:var(--h)">${Math.round(mix[0]*100)}</div><div style="width:${mix[1]*100}%;background:var(--d)">${Math.round(mix[1]*100)}</div><div style="width:${mix[2]*100}%;background:var(--a)">${Math.round(mix[2]*100)}</div>`;
+ const row=(n,p)=>`<tr><td>${n}</td><td>${pct(p[0])}</td><td>${pct(p[1])}</td><td>${pct(p[2])}</td></tr>`;
+ $("models").innerHTML=`<tr><th>Modelo</th><th>Local</th><th>Empate</th><th>Visita</th></tr>`+
+  row("Poisson (goles)",po.p)+row("Regresión softmax",ml)+row("<b>Combinado</b>",mix)+
+  `<tr><td colspan="4" class="mut" style="text-align:left">Elo: ${Math.round(h.elo)} vs ${Math.round(a.elo)} (victoria esperada del local sin empate: ${pct(eh)}). Goles esperados ${po.lh.toFixed(2)} – ${po.la.toFixed(2)}. Más de 2,5 goles: ${pct(po.o25)}. Ambos anotan: ${pct(po.btts)}.</td></tr>`;
+ const od=[+$("o1").value,+$("ox").value,+$("o2").value];
+ CUR.o=od.every(o=>o>1)?od:[null,null,null];
+ if(od.some(o=>!(o>1))){$("value").innerHTML="";$("vnote").textContent="Escribe las tres cuotas (mayores que 1).";return}
+ const imp=od.map(o=>1/o),sum=imp.reduce((s,v)=>s+v,0),fair=imp.map(v=>v/sum);
+ const lab=[hn,"Empate",an];
+ let html=`<tr><th>Resultado</th><th>Cuota</th><th>Casa sin margen</th><th>Nuestro</th><th>EV</th><th>Kelly ¼</th></tr>`,best=-1;
+ od.forEach((o,i)=>{
+  const ev=mix[i]*o-1,k=Math.max(0,ev/(o-1))/4;
+  if(ev>0.03&&(best<0||ev>mix[best]*od[best]-1))best=i;
+  html+=`<tr><td>${lab[i]}</td><td>${o.toFixed(2)}</td><td>${pct(fair[i])}</td><td>${pct(mix[i])}</td><td class="${ev>0?"pos":"neg"}">${(ev*100).toFixed(1)} %</td><td>${k>0?pct(k):"—"}</td></tr>`;
+ });
+ $("value").innerHTML=html;
+ $("vnote").innerHTML=`Margen de la casa: ${((sum-1)*100).toFixed(1)} %. `+(best>=0?`<span class="tag">Posible valor</span> en «${lab[best]}»: el modelo ve más probabilidad que la cuota. Con un historial corto, trata esa diferencia con cautela.`:"Ningún resultado supera un EV de +3 %, así que no hay valor claro.");
+}
+$("train").addEventListener("click",run);
+["home","away","o1","ox","o2"].forEach(id=>$(id).addEventListener("input",predict));
+let MOD=null,SLIP=[],CUR=null,CL=null;
+const f1=x=>(x*100).toFixed(1)+" %";
+const idOf=m=>CL.cod+"|"+m.fecha_iso+"|"+m.local+"|"+m.visitante;
+function addPick(id,txt,p,o,k){
+ const i=SLIP.findIndex(s=>s.id===id);
+ if(i>=0){const same=SLIP[i].k===k;SLIP.splice(i,1);if(same){renderSlip();return}}
+ SLIP.push({id,txt,p,o,k});renderSlip();
+}
+function pick(mi,k){
+ const m=CL.L.partidos[mi],t=[m.local+" gana","Empate",m.visitante+" gana"][k];
+ addPick(idOf(m),m.local+" – "+m.visitante+": "+t,m.p[k],m.cuotas[k],k);
+}
+function addMan(i){if(CUR)addPick("man|"+CUR.id,CUR.n+": "+CUR.txt[i],CUR.p[i],CUR.o[i],i)}
+function quitar(i){SLIP.splice(i,1);renderSlip()}
+function marcar(){
+ document.querySelectorAll("#pred .pk").forEach(b=>{
+  const m=CL&&CL.L.partidos[+b.dataset.i];
+  b.classList.toggle("sel",!!m&&SLIP.some(s=>s.id===idOf(m)&&s.k===+b.dataset.k));
+ });
+}
+function renderSlip(){
+ $("slipempty").hidden=SLIP.length>0;
+ if(!SLIP.length){$("slip").innerHTML="";$("slipres").innerHTML="";marcar();return}
+ $("slip").innerHTML="<tr><th>Selección</th><th>Prob.</th><th>Cuota</th><th>Valor</th><th></th></tr>"+SLIP.map((s,i)=>`<tr><td>${s.txt}</td><td>${f1(s.p)}</td><td>${s.o?s.o.toFixed(2):"—"}</td><td>${s.o?`<span class="${s.p*s.o>1?"pos":"neg"}">${((s.p*s.o-1)*100).toFixed(0)} %</span>`:"—"}</td><td><button class="pk" style="min-width:0" onclick="quitar(${i})" aria-label="Quitar">✕</button></td></tr>`).join("");
+ let P=1;const cum=SLIP.map(s=>f1(P*=s.p));
+ let h=`<p><b>Probabilidad de acertar las ${SLIP.length} selecciones: ${f1(P)}</b></p><p class="mut">Acumulada al sumar cada una: ${cum.join(" → ")}</p>`;
+ if(SLIP.every(s=>s.o)){
+  const O=SLIP.reduce((a,s)=>a*s.o,1),ev=P*O-1,k=Math.max(0,ev/(O-1))/4;
+  h+=`<p>Cuota combinada: <b>${O.toFixed(2)}</b> (la casa implica ${f1(1/O)}). Valor esperado: <span class="${ev>0?"pos":"neg"}">${(ev*100).toFixed(1)} %</span>. ${ev>0?"Kelly ¼: "+f1(Math.min(k,.05))+" de tu banca (tope 5 %).":"Con valor negativo no conviene apostarla."}</p>`;
+ }
+ h+=`<p class="mut">Supone que los partidos son independientes. Cada selección extra multiplica también el margen de la casa.</p>`;
+ $("slipres").innerHTML=h;marcar();
+}
+function armarAuto(){
+ if(!MOD){$("slipmsg").textContent="Aún no hay predicciones cargadas.";return}
+ const n=Math.max(1,Math.min(15,Math.round(+$("nauto").value)||4)),c=[];
+ for(const [cod,L] of Object.entries(MOD.ligas))for(const m of L.partidos){
+  let k=-1;
+  m.edges.forEach((e,i)=>{if(e!=null&&e>0.03&&(k<0||m.p[i]>m.p[k]))k=i});
+  const valor=k>=0;
+  if(!valor)k=m.p.indexOf(Math.max(...m.p));
+  c.push({cod,L,m,k,valor});
+ }
+ c.sort((a,b)=>(b.valor-a.valor)||(b.m.p[b.k]-a.m.p[a.k]));
+ const el=c.slice(0,n);
+ SLIP=el.map(x=>{const m=x.m,t=[m.local+" gana","Empate",m.visitante+" gana"][x.k];
+  return{id:x.cod+"|"+m.fecha_iso+"|"+m.local+"|"+m.visitante,txt:`${x.L.nombre}, ${m.fecha}: ${m.local} – ${m.visitante}: ${t}`,p:m.p[x.k],o:m.cuotas[x.k],k:x.k}});
+ renderSlip();
+ const sv=el.filter(x=>!x.valor).length;
+ $("slipmsg").textContent=!c.length?"No hay próximos partidos cargados.":(c.length<n?`Solo hay ${c.length} partidos disponibles. `:"")+(sv?`${sv} de las selecciones no tiene valor frente a la cuota: se eligieron por ser las más probables.`:"Todas las selecciones tienen valor frente a la cuota.");
+}
+async function verModelos(){
+ try{if(!MOD){const r=await fetch("data/modelos.json",{cache:"no-store"});if(!r.ok)throw 0;MOD=await r.json()}}catch(e){return}
+ const cod=$("liga").value,L=MOD.ligas[cod];
+ CL=L?{cod,L}:null;
+ $("sec-pred").hidden=$("sec-bt").hidden=!L;
+ const S=MOD.seguimiento;
+ $("sec-seg").hidden=!S;
+ if(S)$("segtxt").textContent=S.n?`${S.n} partidos calificados (${S.pendientes} esperando resultado). Acierto ${f1(S.acierto)}, log-loss ${S.logloss.toFixed(3)}${S.logloss_casa?" frente a "+S.logloss_casa.toFixed(3)+" de la casa":""}. Apuestas con ventaja mayor a 5 %: ${S.apuestas}${S.roi!=null?", ROI "+(S.roi*100).toFixed(1)+" %":""}.`:`Todavía no hay partidos calificados (${S.pendientes} esperando resultado). Cada predicción se guarda antes del partido y se califica cuando termina.`;
+ if(!L){renderSlip();return}
+ const d=L.dif_casa,dv=d&&d.ic?` Diferencia de log-loss frente a la casa: ${d.ic[0].toFixed(3)} a ${d.ic[1].toFixed(3)} (95 %), ${d.veredicto}.`:"";
+ $("btnote").textContent=`Se entrenó con el pasado y se probó con los ${L.n_prueba} partidos más recientes de ${L.nombre}, sin que el modelo viera el resultado. El mejor modelo se eligió con los primeros ${L.n_eleccion}; la tabla muestra solo los últimos ${L.n_final}, que no se usaron para elegir. Mejor modelo: ${L.mejor}.${dv}`;
+ $("bt").innerHTML="<tr><th>Modelo</th><th>Acierto</th><th>Log-loss</th><th>Brier</th><th>RPS</th><th>Apuestas</th><th>ROI</th><th>CLV</th></tr>"+
+  L.tabla.map(t=>`<tr${t.modelo===L.mejor?' style="font-weight:800"':""}><td>${t.modelo}</td><td>${f1(t.acierto)}</td><td>${t.logloss.toFixed(3)}</td><td>${t.brier.toFixed(3)}</td><td>${t.rps.toFixed(3)}</td><td>${t.apuestas}</td><td>${t.roi==null?"—":(t.roi*100).toFixed(0)+" % ("+(t.roi_ic?(t.roi_ic[0]*100).toFixed(0)+" a "+(t.roi_ic[1]*100).toFixed(0):"?")+")"}</td><td>${t.clv==null?"—":(t.clv*100).toFixed(1)+" %"}</td></tr>`).join("");
+ $("pmodel").textContent=L.partidos.length?"Predicción con "+L.mejor+". Toca una probabilidad para añadirla a tu combinada.":"No hay próximos partidos cargados todavía.";
+ const lab=["Local","Empate","Visita"];
+ $("pred").innerHTML=L.partidos.length?"<tr><th>Fecha</th><th>Partido</th><th>Local</th><th>Empate</th><th>Visita</th><th>Valor</th></tr>"+
+  L.partidos.map((m,mi)=>{let b=-1;m.edges.forEach((e,i)=>{if(e!=null&&e>0.03&&(b<0||e>m.edges[b]))b=i});
+   return `<tr><td>${m.fecha}</td><td>${m.local} – ${m.visitante}</td>${[0,1,2].map(k=>`<td><button class="pk" data-i="${mi}" data-k="${k}" onclick="pick(${mi},${k})">${f1(m.p[k])}</button></td>`).join("")}<td class="${b>=0?"pos":""}">${b>=0?lab[b]+" +"+(m.edges[b]*100).toFixed(0)+" %":"—"}</td></tr>`}).join(""):"";
+ renderSlip();
+}
+async function cargarLiga(){
+ try{
+  const r=await fetch("data/"+$("liga").value+".csv",{cache:"no-store"});
+  if(!r.ok)throw 0;
+  $("data").value=await r.text();
+ }catch(e){$("data").value=demo()}
+ run();
+ verModelos();
+}
+async function init(){
+ renderSlip();
+ try{
+  const r=await fetch("data/ligas.json",{cache:"no-store"});
+  if(!r.ok)throw 0;
+  const j=await r.json();
+  $("liga").innerHTML=j.ligas.map(l=>`<option value="${l.codigo}">${l.nombre}</option>`).join("");
+  $("liga").addEventListener("change",cargarLiga);
+  await cargarLiga();
+  $("msg").textContent+=" Datos actualizados el "+j.actualizado+".";
+ }catch(e){
+  $("liga").innerHTML="<option>Simulada</option>";
+  $("data").value=demo();run();
+ }
+}
+$("auto").addEventListener("click",armarAuto);
+$("slipclr").addEventListener("click",()=>{SLIP=[];$("slipmsg").textContent="";renderSlip()});
+init();
+</script>
+</body>
+</html>
